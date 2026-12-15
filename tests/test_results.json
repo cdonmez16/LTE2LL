@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-15 13:39",
+ "passed": 50,
+ "total": 50,
+ "results": [
+  {
+   "test": "Data loading & initialisation (served under /LTE2LL/ sub-path)",
+   "pass": true,
+   "detail": "0.6s; errors=[] failed=[]"
+  },
+  {
+   "test": "All European LTE markers rendered",
+   "pass": true,
+   "detail": "628 of 628 mapped European LTEs (dataset total 731)"
+  },
+  {
+   "test": "All mapped Living Lab markers rendered (default layers)",
+   "pass": true,
+   "detail": "106 of 106"
+  },
+  {
+   "test": "Lighthouse and experimentation-site layers toggle on",
+   "pass": true,
+   "detail": "183 of 183 LL/LH/ES points"
+  },
+  {
+   "test": "All LTE coordinates project to finite EPSG:3035 positions",
+   "pass": true,
+   "detail": "0 invalid"
+  },
+  {
+   "test": "Browser (JS) and Python reference matching produce identical ranked links",
+   "pass": true,
+   "detail": "77 Living Labs compared; mismatches: []"
+  },
+  {
+   "test": "Selected LL points fall inside the correct country of the rendered basemap (incl. Lesvos, Menorca)",
+   "pass": true,
+   "detail": "16 checked"
+  },
+  {
+   "test": "Island LLs: Lesvos and Menorca points inside their island polygons with correct extents",
+   "pass": true,
+   "detail": "{\"lesvos\": true, \"lesvosBounds\": [38.967353, 25.834646, 39.383002, 26.612315], \"menorca\": true, \"menorcaBounds\": [39.816474, 3.803152, 40.079413, 4.337087]}"
+  },
+  {
+   "test": "Documented coordinate corrections applied (Borgeby R3-9001 → SLU; La Cage → Versailles)",
+   "pass": true,
+   "detail": "[55.7379, 13.0526, \"corrected_authoritative_source\", 48.8081, \"corrected_probable_transcription_error\"]"
+  },
+  {
+   "test": "Every country filter shows exactly that country’s LTEs and LLs (32 countries)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Multi-country selection (Germany + France + Greece)",
+   "pass": true,
+   "detail": "{\"shown\": 300, \"exp\": 300}"
+  },
+  {
+   "test": "REGRESSION: selecting countries then “All Europe” restores all LTEs (none hidden)",
+   "pass": true,
+   "detail": "{\"shown\": 628, \"all\": 628, \"ll\": 106, \"btn\": \"All Europe\"}"
+  },
+  {
+   "test": "REGRESSION: All Europe after a selection-while-filtered still shows all LTEs",
+   "pass": true,
+   "detail": "{\"shown\": 628, \"all\": 628}"
+  },
+  {
+   "test": "Pan, zoom and reset extent",
+   "pass": true,
+   "detail": "zoom after pan 4; after reset [1.25, 52.018934346959625, 11.01843531392072]"
+  },
+  {
+   "test": "Zoom control button works",
+   "pass": true,
+   "detail": "zoom 1.75"
+  },
+  {
+   "test": "LL → LTE (Germany): IAT-DE-02 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "IAT Living Lab Havelland: 40 listed, 15 lines, dossier items 8"
+  },
+  {
+   "test": "LL → LTE (France): SOILCR-01 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "SOILCRATES Landes Living Lab: 27 listed, 15 lines, dossier items 8"
+  },
+  {
+   "test": "LL → LTE (Spain): GOV-03 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "Menorca Living Soil: 40 listed, 15 lines, dossier items 8"
+  },
+  {
+   "test": "LL → LTE (Italy): LILAS-03 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "SHARE Innovation Lab: 40 listed, 15 lines, dossier items 8"
+  },
+  {
+   "test": "LL → LTE (Greece): GOV-01 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "Aegean Living Lab: 5 listed, 5 lines, dossier items 8"
+  },
+  {
+   "test": "LL → LTE (Netherlands): SOILCR-04 shows candidate LTEs, map lines and an 8-point dossier",
+   "pass": true,
+   "detail": "SOILCRATES Netherlands Living Lab: 40 listed, 15 lines, dossier items 8"
+  },
+  {
+   "test": "LTE → LL reverse exploration (Bad Lauchstädt)",
+   "pass": true,
+   "detail": "{\"n\": 19, \"lines\": 15, \"h\": \"LTE Bad Lauchstaedt, Modellversuch Stalldungsteigerung\"}"
+  },
+  {
+   "test": "Link search range “Same country” restricts candidates to the LL country",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "“Matched sites only” layer shows only linked sites",
+   "pass": true,
+   "detail": "{\"nLte\": 5, \"nLL\": 1, \"nLinks\": 5}"
+  },
+  {
+   "test": "Matrix → map synchronisation (Tillage × SOC cell filters LTE markers)",
+   "pass": true,
+   "detail": "{\"shown\": 41, \"exp\": 41, \"cell\": \"Tillage \\u00d7 Soil organic carbon / SOM\"}"
+  },
+  {
+   "test": "Sankey LTE → LL renders four stages",
+   "pass": true,
+   "detail": "{\"n\": 50, \"l\": 182}"
+  },
+  {
+   "test": "Reverse Sankey starts with Living Labs and ends with LTE experiments",
+   "pass": true,
+   "detail": "{\"n\": 54, \"lastKinds\": [\"T\"], \"firstKinds\": [\"L\"]}"
+  },
+  {
+   "test": "Clicking a named Sankey node selects it on the map",
+   "pass": true,
+   "detail": "{\"view\": \"explore\", \"sel\": {\"type\": \"lte\", \"id\": \"BR-0513\"}}"
+  },
+  {
+   "test": "Stakeholder inputs recorded, flagged as unverified, turned into research questions",
+   "pass": true,
+   "detail": "{\"inputs\": 2, \"badge\": 2, \"qs\": 2}"
+  },
+  {
+   "test": "Joint protocol drafted (stakeholder inputs kept separate from evidence)",
+   "pass": true,
+   "detail": "Joint LTE–Living Lab protocol (draft)  Living Lab: Menorca Living Soil (Spain) — Documented region (polygon)  Long-term "
+  },
+  {
+   "test": "Protocol Markdown export",
+   "pass": true,
+   "detail": "lte2ll_joint_protocol_GOV-03.md"
+  },
+  {
+   "test": "Stakeholder input JSON export carries unverified status",
+   "pass": true,
+   "detail": "lte2ll_stakeholder_inputs_GOV-03.json"
+  },
+  {
+   "test": "Stakeholder input never enters the evidence dataset",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Assistant: “Which LTEs could inform the Menorca Living Lab on manure and nutrient losses?”",
+   "pass": true,
+   "detail": "select Living Lab “Menorca Living Soil”; restrict to practices: Organic amendments; require documented outcome: Soil nutrients (N, P, K, Mg), Nutrient losses, l"
+  },
+  {
+   "test": "Assistant: “Candidate LTEs for the Havelland Living Lab”",
+   "pass": true,
+   "detail": "select Living Lab “IAT Living Lab Havelland”; open link dossier for the first candidate"
+  },
+  {
+   "test": "Assistant: “Which Living Labs could use the Bad Lauchstädt experiments?”",
+   "pass": true,
+   "detail": "select LTE “LTE Bad Lauchstaedt, Statischer Duengungsversuch V120” (reverse exploration)"
+  },
+  {
+   "test": "Assistant: “Tillage experiments in Poland with documented SOC”",
+   "pass": true,
+   "detail": "country filter: Poland; zoom to selection; map filter: Tillage × Soil organic carbon / SOM"
+  },
+  {
+   "test": "Assistant: “show LTEs in Czechia and Austria”",
+   "pass": true,
+   "detail": "country filter: Czechia, Austria; zoom to selection"
+  },
+  {
+   "test": "Assistant: “What can the Lesvos Living Lab contribute to LTE research?”",
+   "pass": true,
+   "detail": "select Living Lab “Aegean Living Lab”; derive LL → LTE contributions; open link dossier for the first candidate"
+  },
+  {
+   "test": "Assistant: “Why is this link proposed and what is uncertain?”",
+   "pass": true,
+   "detail": "explain current link"
+  },
+  {
+   "test": "Assistant: “Show the evidence gaps”",
+   "pass": true,
+   "detail": "compute gap assessment for scope Czechia, Austria"
+  },
+  {
+   "test": "Assistant: “reset”",
+   "pass": true,
+   "detail": "reset filters; reset map extent"
+  },
+  {
+   "test": "Assistant keeps its answer visible and offers “View on map”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "“View on map” opens Explore with the assistant’s selection and link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Briefing export .md",
+   "pass": true,
+   "detail": "lte2ll_briefing_GOV-03.md (8182 chars)"
+  },
+  {
+   "test": "Briefing export .json",
+   "pass": true,
+   "detail": "lte2ll_briefing_GOV-03.json (111862 chars)"
+  },
+  {
+   "test": "Briefing export .csv",
+   "pass": true,
+   "detail": "lte2ll_links_GOV-03.csv (55534 chars)"
+  },
+  {
+   "test": "Data & methods view renders verification and provenance tables",
+   "pass": true,
+   "detail": "4 tables"
+  },
+  {
+   "test": "No JavaScript errors or failed requests during the session (HTTP)",
+   "pass": true,
+   "detail": "errors=[] failed=[]"
+  },
+  {
+   "test": "Opens directly from file:// without a server",
+   "pass": true,
+   "detail": "{\"nLte\": 628, \"nLL\": 106, \"nLinks\": 116}"
+  }
+ ]
+}
