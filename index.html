@@ -3,27 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LTE2LL v1.0.2 | Bidirectional Knowledge Pathways</title>
+<title>LTE2LL v1.0.3 | Spatial Platform for LTE–LL Exchange Pathways</title>
 <meta name="description" content="Geospatial workbench linking European long-term agricultural field experiments (LTEs) and soil Living Labs (LLs): candidate knowledge connections, evidence matrices, co-design and evidence briefings.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="css/app.css?v=1.0.2">
+<link rel="stylesheet" href="css/app.css?v=1.0.3">
 </head>
 <body>
 <div id="app">
   <nav class="rail" aria-label="Workspaces">
-    <div class="brand"><span class="b1">LTE</span><span class="b2">2</span><span class="b1">LL</span><small>v1.0.2</small></div>
-    <div class="rail-sub">A geospatial platform for <strong>bidirectional knowledge pathways</strong> between long-term experiments and Living Labs.</div>
+    <div class="brand-zone">
+      <div class="brand-kicker">EUROPEAN RESEARCH PLATFORM</div>
+      <div class="brand"><span class="b1">LTE</span><span class="b2">2</span><span class="b1">LL</span><small>v1.0.3</small></div>
+      <div class="rail-sub"><strong>Spatial Platform for<br>LTE–LL Exchange Pathways</strong></div>
+      <div class="brand-map" aria-hidden="true">
+        <svg viewBox="0 0 270 106" role="presentation" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="pathglow" x1="0" x2="1"><stop stop-color="#44d9d4"/><stop offset="1" stop-color="#3b9df5"/></linearGradient></defs>
+          <g fill="none" stroke="#377d9b" stroke-width="0.85" opacity=".55">
+            <path d="M72 12L97 7 110 20 106 36 126 43 114 66 91 61 84 80 67 72 51 84 42 65 34 46 50 38 52 21Z"/>
+            <path d="M140 17L159 10 171 23 191 20 204 36 188 52 205 66 186 78 175 91 154 79 141 87 130 67 119 51 132 35Z"/>
+            <path d="M99 83L112 78 128 91 123 103 110 100Z"/>
+            <path d="M20 35L32 32 37 41 29 49 17 46Z"/><path d="M12 52L22 49 25 61 17 64Z"/>
+          </g>
+          <g fill="none" stroke="url(#pathglow)" stroke-linecap="round">
+            <path d="M26 56 Q91 -4 170 43" stroke-width="1.7" opacity=".8"/>
+            <path d="M26 56 Q94 53 198 65" stroke-width="1.3" opacity=".65"/>
+            <path d="M91 61 Q123 24 170 43" stroke-width="1.4" opacity=".85"/>
+            <path d="M91 61 Q149 102 198 65" stroke-width="1.15" opacity=".6"/>
+          </g>
+          <g fill="#76eee7" stroke="#0b2f48" stroke-width="2"><circle cx="26" cy="56" r="3.4"/><circle cx="91" cy="61" r="3.2"/><circle cx="170" cy="43" r="3.6"/><circle cx="198" cy="65" r="3.3"/></g>
+          <path d="M0 104H270" stroke="#3ad6ea" opacity=".45"/>
+        </svg>
+      </div>
+    </div>
     <button class="nav" data-view="explore" aria-current="page"><b>01</b><span>Explore Europe</span></button>
     <button class="nav" data-view="intel"><b>02</b><span>Transfer intelligence</span></button>
     <button class="nav" data-view="codesign"><b>03</b><span>Living Lab co-design</span></button>
     <button class="nav" data-view="agent"><b>04</b><span>Participatory Research Agent</span></button>
     <button class="nav" data-view="brief"><b>05</b><span>Evidence briefing</span></button>
     <button class="nav" data-view="methods"><b>06</b><span>Data &amp; methods</span></button>
+    <div class="brand-copyright">© 2026 <strong>Cenk Dönmez</strong><span>LTE2LL research software · <a href="LICENSE" target="_blank" rel="noopener">MIT licence</a></span></div>
     <div class="rail-foot">
       <div id="railCounts"></div>
       <div class="rail-note">Lines show <em>candidate thematic knowledge connections</em> derived from metadata — not proven transferability or existing collaboration.</div>
-      <div class="site-copyright">© 2026 Cenk Dönmez<br><span>LTE2LL research software · <a href="LICENSE" target="_blank" rel="noopener">MIT code licence</a></span></div>
+
     </div>
   </nav>
 
