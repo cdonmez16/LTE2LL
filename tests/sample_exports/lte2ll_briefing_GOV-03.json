@@ -1,0 +1,3364 @@
+{
+ "title": "Evidence briefing — Menorca Living Soil",
+ "generated": "2026-12-15",
+ "app": "LTE2LL v1.0",
+ "data_build": "2026-12-15",
+ "scope": {
+  "countries": [],
+  "link_range": "europe",
+  "min_tier": "B"
+ },
+ "selection": {
+  "type": "ll",
+  "id": "GOV-03"
+ },
+ "links": [
+  {
+   "tier": "A",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Darmstadt, Langzeit-Duengungsversuch",
+   "lte_id": "BR-0232",
+   "lte_site": "Darmstadt",
+   "lte_country": "Germany",
+   "lte_period": "1980-Finished/2009",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1155,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: yield; Soil: humus content and quality, Corg, Cmik, microbial activity (C, N, P, S), dehydrogenase activity, arbuscular mycorrhiza, ergosterol, N2O-emissions",
+   "lte_institution": "Forschungsring fuer Biologisch-Dynamische Wirtschaftsweise e.V., Darmstadt",
+   "lte_reference": "(Körschens, 1994), (Raupp, 2006), (Rex, 2000), (Sradnick et al., 2014), (Urbatzka et al., 2011), (Umweltbundesamt, 2008)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "A",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Lelystad, BalPfertGr-C",
+   "lte_id": "BR-0507",
+   "lte_site": "Lelystad",
+   "lte_country": "Netherlands",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1401,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Dissolved organic matter/DOM; Carbonates; Clay-sized fraction MAOM (size); C:N ratio; Soil basal respiration; Microbial biomass Carbon; Yield; Biomass; Microorganisms; Plants; Aboveground biomass; CO2 fluxes/Carbon Dioxide fluxes; Roots; USDA/WRB soil texture",
+   "lte_institution": "Wageningen University and Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "A",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Arganda del Rey, BIOCHAR_POVEDA",
+   "lte_id": "BR-0439",
+   "lte_site": "Arganda del Rey",
+   "lte_country": "Spain",
+   "lte_period": "2012-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 642,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Soil respiration, Enzyme activity, Dehydrogenase activity, Biomass, Harvest index, Yield, metals, Total elements (Ca, Mg, P, Na), Total Nitrogen, C/N ratio, Carbon dioxide emission, Total Carbon",
+   "lte_institution": "Agencia Estatal Consejo Superior Deinvestigaciones Cientificas",
+   "lte_reference": "https://doi.org/10.1016/j.scitotenv.2014.02.103\r\nhttps://doi.org/10.1016/j.agee.2015.12.001\r\nhttps://doi.org/10.1016/j.agee.2023.108777",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "A",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Skriduklaustur",
+   "lte_id": "BR-0590",
+   "lte_site": "The fram at Skriduklaustur",
+   "lte_country": "Iceland",
+   "lte_period": "1963-Finished/2006",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 3045,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "soil pH, soil organic matter, ammonium nitrate, calcium nitrate, ammonium sulphate",
+   "lte_institution": "Hvanneyri Agricultural University",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Harpenden, Park Grass",
+   "lte_id": "BR-0065",
+   "lte_site": "Harpenden",
+   "lte_country": "United Kingdom",
+   "lte_period": "1856-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1362,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield, nutrients",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "GLTEN 2021, Macdonald et al. 2018",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Harpenden, Park Grass",
+   "lte_id": "BR-0168",
+   "lte_site": "Harpenden",
+   "lte_country": "United Kingdom",
+   "lte_period": "1856-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1362,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield, nutrients",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "GLTEN 2021, Macdonald et al. 2018",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Renningen, Versuch 251 (Wechselduengungsversuch)",
+   "lte_id": "BR-0412",
+   "lte_site": "Renningen",
+   "lte_country": "Germany",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1051,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: dry matter yield, composition of the crop; Soil: Nt, TC, P, K, Mg, pH value",
+   "lte_institution": "University of Hohenheim",
+   "lte_reference": "Schellberg, J. (2017). Pers. Communication.; Universität Hohenheim (2010). Versuchsfeldführer 2009/2010 Ihinger Hof.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG2 - Grasland, Guelle experiment",
+   "lte_id": "BR-0007",
+   "lte_site": "Gumpenstein",
+   "lte_country": "Austria",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1163,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Liebefeld-Bern, Soil load test",
+   "lte_id": "BR-0016",
+   "lte_site": "Liebefeld-Bern",
+   "lte_country": "Switzerland",
+   "lte_period": "1976-Unknown",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 823,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Agroscope",
+   "lte_reference": "Mediavilla et al. 1995",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Koenigsmoor/Nordheide, Koenigsmoor/Nordheide",
+   "lte_id": "BR-0416",
+   "lte_site": "Koenigsmoor/Nordheide",
+   "lte_country": "Germany",
+   "lte_period": "1967-Finished/1998",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1537,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Niedersaechsisches Landesamt fuer Bodenforschung (NLfB)",
+   "lte_reference": "(Körschens, 1994)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Niederblockland",
+   "lte_id": "BR-0213",
+   "lte_site": "Niederblockland",
+   "lte_country": "Germany",
+   "lte_period": "1972-Finished/Before 1998",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1513,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Niedersaechsisches Landesamt fuer Bodenforschung (NLfB)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Harpenden, Broadbalk",
+   "lte_id": "BR-0071",
+   "lte_site": "Harpenden",
+   "lte_country": "United Kingdom",
+   "lte_period": "1843-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1362,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield, nutrients, quality, weed species richness; Soil: organic carbon, total nitrogen, plant available phosphorus, bulk density",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "GLTEN 2021, Macdonald et al. 2018",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "42 parcelles LTE",
+   "lte_id": "BR-0619",
+   "lte_site": "Versailles",
+   "lte_country": "France",
+   "lte_period": "1928-Stopped",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 997,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "INRA Unite Agro-Impact; Arvalis Institut du Vegetal; Chambre d¬íAgriculture du Finistere, Rue Fernand Christ, 02007 Laon Cedex, France",
+   "lte_reference": "Unknown",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Steinach, Gruenlandversuch Weiherwiese",
+   "lte_id": "BR-0183",
+   "lte_site": "Steinach",
+   "lte_country": "Germany",
+   "lte_period": "1933-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1208,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, average crop height; Soil: pH value, P, K",
+   "lte_institution": "Bavarian State Research Center for Agriculture (LfL)",
+   "lte_reference": "Schellberg, J. 2017, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Freising, K-, P-, N-Steigerung zu Gruenland",
+   "lte_id": "BR-0239",
+   "lte_site": "Freising",
+   "lte_country": "Germany",
+   "lte_period": "1935-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1121,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Technical University of Munich",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rengen-Daun, Schachbrettversuch / Dauerduengungsversuch auf Gruenland",
+   "lte_id": "BR-0295",
+   "lte_site": "Rengen-Daun",
+   "lte_country": "Germany",
+   "lte_period": "1941-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1165,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: dry mass, yield, quality, plant community; Soil: nutrients",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Pude, pers. Kommunikation",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG7 - N-fertilization experiment",
+   "lte_id": "BR-0013",
+   "lte_site": "Admont",
+   "lte_country": "Austria",
+   "lte_period": "1944-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1189,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG5 - Meadow fertilization experiment",
+   "lte_id": "BR-0011",
+   "lte_site": "Admont",
+   "lte_country": "Austria",
+   "lte_period": "1946-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1189,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Halle, Organische Duengung (Feld F)",
+   "lte_id": "BR-0421",
+   "lte_site": "Halle",
+   "lte_country": "Germany",
+   "lte_period": "1949-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1423,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, NPK; Soil: humus content, C, N, pH-value, P, K",
+   "lte_institution": "Martin Luther University of Halle",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE St. Peter, P-Duengungsversuch",
+   "lte_id": "BR-0415",
+   "lte_site": "St. Peter",
+   "lte_country": "Germany",
+   "lte_period": "1954-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 953,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, plant community, nutrient removal; Soil: div. parameter",
+   "lte_institution": "FEhS-Institut fuer Baustoff-Forschung e.V.",
+   "lte_reference": "Rex, pers. Kommunikation 3.2.17",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Giessen, Erschoepfungsversuch (EV)",
+   "lte_id": "BR-0375",
+   "lte_site": "Giessen",
+   "lte_country": "Germany",
+   "lte_period": "1954-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1237,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: Nt, TC, P, K, Ca, Mg, pH value, Na, S",
+   "lte_institution": "Justus Liebig University Giessen",
+   "lte_reference": "Macholdt, pers. Kommunikation 23.06.2017",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Fuchsenbigl (Marchfeld), Tillage, P- and K-fertilization experiment, crop residues incorporation / removal",
+   "lte_id": "BR-0194",
+   "lte_site": "Fuchsenbigl (Marchfeld)",
+   "lte_country": "Austria",
+   "lte_period": "1954-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1365,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, quality; Soil: pH, SOC, TN, potential N mineralization, Nmin, P, K, Mg, CEC, texture, trace elements, microbiological parameters",
+   "lte_institution": "The Austrian Agency for Health and Food Safety (AGES)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Freising, Stroh/Stalldung-Fruchtfolge",
+   "lte_id": "BR-0306",
+   "lte_site": "Freising",
+   "lte_country": "Germany",
+   "lte_period": "1955-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1121,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Technical University of Munich",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rottenhaus, P- and K-fertilization experiment, crop residues incorporation / removal",
+   "lte_id": "BR-0001",
+   "lte_site": "Rottenhaus/Grabenegg",
+   "lte_country": "Austria",
+   "lte_period": "1956-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1268,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: yield, quality parameters; Soil: pH, SOC, TN, potential N mineralization, Nmin, P, K, Mg, CEC, texture, trace elements in EDTA and Aqua Regia (AR), microbiological parameters",
+   "lte_institution": "The Austrian Agency for Health and Food Safety (AGES)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Speyer, Humusversuch",
+   "lte_id": "BR-0320",
+   "lte_site": "Speyer",
+   "lte_country": "Germany",
+   "lte_period": "1958-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1102,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: pH value, Corg, Nt, P, K, Mg, B",
+   "lte_institution": "Landwirtschaftliche Untersuchungs- und Forschungsanstalt Speyer",
+   "lte_reference": "Armbruster pers. Kommunikation 10.07.2017 ; LUFA-Speyer (2010). Feldversuchswesen Historie. Retrieved 30.07.2018, from http://www.lufa-speyer.de/index.php/dienstleistungen/feldversuchswesen/feldversuchswesen-historie.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rauischholzhausen, Organische Duengung / Stalldung Schafpferchversuch",
+   "lte_id": "BR-0204",
+   "lte_site": "Rauischholzhausen",
+   "lte_country": "Germany",
+   "lte_period": "1954-Finished/2022",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1260,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Justus Liebig University Giessen",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG1 - Nutrient deficiency experiment",
+   "lte_id": "BR-0008",
+   "lte_site": "Gumpenstein",
+   "lte_country": "Austria",
+   "lte_period": "1960-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1163,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG4 - Fertilization and use experiment",
+   "lte_id": "BR-0010",
+   "lte_site": "Gumpenstein",
+   "lte_country": "Austria",
+   "lte_period": "1961-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1163,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rotthalmuenster, Statischer Dauerduengungsversuch",
+   "lte_id": "BR-0349",
+   "lte_site": "Rotthalmuenster",
+   "lte_country": "Germany",
+   "lte_period": "1961-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1185,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield",
+   "lte_institution": "Hoehere Landbauschule Rotthalmuenster",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG9 - Alm fertilization experiment",
+   "lte_id": "BR-0015",
+   "lte_site": "Zachenschöbel",
+   "lte_country": "Austria",
+   "lte_period": "1964-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1159,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG8 - Lime fertilization experiment",
+   "lte_id": "BR-0014",
+   "lte_site": "Zachenschöbel",
+   "lte_country": "Austria",
+   "lte_period": "1964-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1159,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Meckenheim, Strohduengung mit Faulschlamm",
+   "lte_id": "BR-0181",
+   "lte_site": "Meckenheim",
+   "lte_country": "Germany",
+   "lte_period": "1960-Finished/2022",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1209,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Hüging, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Renningen, Versuch 250 (Naehrstoffmangelversuch)",
+   "lte_id": "BR-0411",
+   "lte_site": "Renningen",
+   "lte_country": "Germany",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1051,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: dry matter yield, composition of the crop; Soil: Nt, TC, P, K, Mg, pH value",
+   "lte_institution": "University of Hohenheim",
+   "lte_reference": "(Schellberg, 2017), (Universität Hohenheim, 2010)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Meckenheim, Strohduengung mit verschiedenen N-Formen",
+   "lte_id": "BR-0208",
+   "lte_site": "Meckenheim",
+   "lte_country": "Germany",
+   "lte_period": "1962-Finished/2022",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1209,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Hüging, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rauischholzhausen, Gruenduengung / Strohduengungsversuch",
+   "lte_id": "BR-0425",
+   "lte_site": "Rauischholzhausen",
+   "lte_country": "Germany",
+   "lte_period": "1962-Finished/2022",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1259,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Justus Liebig University Giessen",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Bad Salzungen, Dauerduengungsversuch L28",
+   "lte_id": "BR-0332",
+   "lte_site": "Bad Salzungen",
+   "lte_country": "Germany",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1299,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: field emergence, yield; Soil: Nmin, Smin, pH value, P, K, Mg, Nt, TC",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "IOSDV / ILTE (2016b). Sommertagung. Bad Salzungen, 26.06.-29.06.2016",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Methau, Dauerduengungsversuch L28",
+   "lte_id": "BR-0360",
+   "lte_site": "Methau",
+   "lte_country": "Germany",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1413,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: field emergence, start of vegetation, stand density, yield, DM, thousand kernel weight; Soil: Nmin, Smin, pH value, P, K, Mg, Nt, TC",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "UFZ (2012)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Sproeda, Dauerduengungsversuch L28",
+   "lte_id": "BR-0217",
+   "lte_site": "Sproeda",
+   "lte_country": "Germany",
+   "lte_period": "1966-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1443,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: field emergence, start of vegetation, stand density, yield, DM, thousand kernel weight; Soil: Nmin, Smin, pH value, P, K, Mg, Nt, TC, Corg",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "Grunert, pers. Communication; UFZ (2012)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Gumpenstein, GG6 - Fertilization experiment",
+   "lte_id": "BR-0012",
+   "lte_site": "Admont",
+   "lte_country": "Austria",
+   "lte_period": "1969-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1189,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Hoehere Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Meckenheim, Organische Duengung",
+   "lte_id": "BR-0364",
+   "lte_site": "Meckenheim",
+   "lte_country": "Germany",
+   "lte_period": "1959-Finished/2009",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1209,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Hüging, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Rotthalmuenster, Koernermais Daueranbau",
+   "lte_id": "BR-0283",
+   "lte_site": "Rotthalmuenster",
+   "lte_country": "Germany",
+   "lte_period": "1979-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1185,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield",
+   "lte_institution": "Hoehere Landbauschule Rotthalmuenster",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Speyer, Internationaler Organischer Stickstoffduengungs-Versuch (IOSDV)",
+   "lte_id": "BR-0287",
+   "lte_site": "Speyer",
+   "lte_country": "Germany",
+   "lte_period": "1983-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1102,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, thousand kernel weight; Soil: TC, Corg, Nt, pH value, P, K, Mg",
+   "lte_institution": "Landwirtschaftliche Untersuchungs- und Forschungsanstalt Speyer",
+   "lte_reference": "Armbruster pers. Kommunikation 10.07.2017 ; LUFA-Speyer (2010). Feldversuchswesen Historie. Retrieved 30.07.2018, from http://www.lufa-speyer.de/index.php/dienstleistungen/feldversuchswesen/feldversuchswesen-historie.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Bad Lauchstaedt, Modellversuch Stalldungsteigerung",
+   "lte_id": "BR-0257",
+   "lte_site": "Bad Lauchstaedt",
+   "lte_country": "Germany",
+   "lte_period": "1983-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1409,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield,starch content-potatoes, C, N, P, K; Soil: Corg, Nt, C, N, pH value, Nmin",
+   "lte_institution": "Helmholtz Centre for Environmental Research - UFZ",
+   "lte_reference": "Merbach, pers. Kommunikation 14.07.2017",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hennef, Referenzflaeche",
+   "lte_id": "BR-0346",
+   "lte_site": "Hennef",
+   "lte_country": "Germany",
+   "lte_period": "1989-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1231,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: nutrient contents",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Köpke, pers. Kommunikation 23.2.17",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Roesrath, Kalk-Duengungsversuch",
+   "lte_id": "BR-0236",
+   "lte_site": "Roesrath",
+   "lte_country": "Germany",
+   "lte_period": "1990-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1242,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, plant community, nutrient removal; Soil: pH value, diverse parameter",
+   "lte_institution": "FEhS-Institut fuer Baustoff-Forschung e.V.",
+   "lte_reference": "Rex, pers. Kommunikation 3.2.17;",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Ritzelhof, Compost experiment",
+   "lte_id": "BR-0002",
+   "lte_site": "Ritzlhof near Linz",
+   "lte_country": "Austria",
+   "lte_period": "1991-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1242,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, quality parameters; Soil: pH, SOC, TN, potential N mineralization, Nmin, P, K, Mg, CEC, texture, trace elements, microbiological parameters",
+   "lte_institution": "The Austrian Agency for Health and Food Safety (AGES)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Ritzlhof, Kompostversuch",
+   "lte_id": "BR-0303",
+   "lte_site": "Ritzlhof bei Linz (Oberoesterreich, Austria)",
+   "lte_country": "Austria",
+   "lte_period": "1991-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1242,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: yield, quality; Soil: pH-value, Corg, Nt, potential N-mineralization, Nmin, P, K ,Mg, effective cation exchange capacity, soil structure, trace elements",
+   "lte_institution": "The Austrian Agency for Health and Food Safety (AGES)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Tetto Frati",
+   "lte_id": "BR-0638",
+   "lte_site": "Piedmont, NW Italy",
+   "lte_country": "Italy",
+   "lte_period": "1992-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 625,
+   "lte_coordinate": "precise",
+   "lte_parameters": "texture and water retention (once); bulk density, Total Carbon, Soil Organic Matter, Soil Organic Carbon, C/N ratio, Available Phosphorus (every 3 years over 3 depths down to 90cm)",
+   "lte_institution": "Universita Degli Studi Di Torino",
+   "lte_reference": "Unknown",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Ascot, Nash's Field Experiment",
+   "lte_id": "BR-0494",
+   "lte_site": "Imperial College London, Silwood Park Campus, SL5 7PY, Ascot Berkshire",
+   "lte_country": "United Kingdom",
+   "lte_period": "1992-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1325,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Department of Life Sciences, Imperial College London",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hennef, Dauerfeldversuch Bodenfruchtbarkeit",
+   "lte_id": "BR-0241",
+   "lte_site": "Hennef",
+   "lte_country": "Germany",
+   "lte_period": "1993-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1231,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield and yield parameter; Soil: nutrients, soil microbiological parameter",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Köpke, pers. Kommunikation; Pude, pers. Kommunikation 24.02.17;",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Seehausen, Guelledauerversuch",
+   "lte_id": "BR-0211",
+   "lte_site": "Seehausen",
+   "lte_country": "Germany",
+   "lte_period": "1967-Finished/Between 2000 and 2006",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1428,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: dry mass yield, N removal, P removal, K removal; Soil: TC, P, K",
+   "lte_institution": "Martin Luther University of Halle",
+   "lte_reference": "Franko, U. (o. J.). somnet exp de.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Husborne Crawley, Metal Amended Liquid Sludge Experiment",
+   "lte_id": "BR-0176",
+   "lte_site": "Husborne Crawley",
+   "lte_country": "United Kingdom",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1388,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Husborne Crawley, Contaminated sludge cake experiment",
+   "lte_id": "BR-0175",
+   "lte_site": "Husborne Crawley",
+   "lte_country": "United Kingdom",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1388,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Bernburg-Strenzfeld, Grundbodenbearbeitung und Distelbekaempfung, oekologisch viehlos (urspruenglich Grundbodenbearbeitung und Duengung, oekologisch viehlos)",
+   "lte_id": "BR-0269",
+   "lte_site": "Bernburg-Strenzfeld",
+   "lte_country": "Germany",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1446,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: field emergence, density, yield, N, P, K, Mg, quality; Soil: Nmin, BD, water, pH value, P, K, Mg, TC, CaCO3, Corg, Nt, C/N ratio",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt (LLG)",
+   "lte_reference": "Julius-Kühn-Institut (2018). Versuchsfeld Groß-Lüsewitz. Retrieved 30.07.2018, from https://www.julius-kuehn.de/vf/gross-luesewitz/.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Christgruen, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0252",
+   "lte_site": "Christgruen",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1342,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Christgruen, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0286",
+   "lte_site": "Christgruen",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1342,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Harpenden, Rothamsted Amounts of Straw",
+   "lte_id": "BR-0197",
+   "lte_site": "Harpenden",
+   "lte_country": "United Kingdom",
+   "lte_period": "1987-Finished/2017",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1362,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "GLTEN 2022",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Husborne Crawley, Woburn Amounts of Straw",
+   "lte_id": "BR-0179",
+   "lte_site": "Husborne Crawley",
+   "lte_country": "United Kingdom",
+   "lte_period": "1987-Finished/2017",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1388,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Rothamsted Research, West Common, Harpenden, Hertfordshire, AL5 2JQ, Great Britain",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Forchheim, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0316",
+   "lte_site": "Forchheim",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1395,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Forchheim, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0331",
+   "lte_site": "Forchheim",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1395,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hayn, Stickstoffduengung auf Gruenland",
+   "lte_id": "BR-0231",
+   "lte_site": "Hayn",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1401,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, quality, weeds, diseases; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt (LLG)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hayn, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0368",
+   "lte_site": "Hayn",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1401,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hayn, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0369",
+   "lte_site": "Hayn",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1402,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hessberg, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0249",
+   "lte_site": "Hessberg",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1277,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Hessberg, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0325",
+   "lte_site": "Hessberg",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1277,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Oberweissbach, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0221",
+   "lte_site": "Oberweissbach",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1305,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner et al. 2016; Greiner, pers. Kommunikation",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Oberweissbach, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0225",
+   "lte_site": "Oberweissbach",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1305,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Wechmar, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0297",
+   "lte_site": "Wechmar",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1324,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Wechmar, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0276",
+   "lte_site": "Wechmar",
+   "lte_country": "Germany",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1324,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses",
+   "lte_institution": "Thueringer Landesanstalt fuer Landwirtschaft",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Zegveld, BalPfertGr-P",
+   "lte_id": "BR-0572",
+   "lte_site": "Zegveld",
+   "lte_country": "Netherlands",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1406,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "C:N ratio; Bulk density; Aggregate; Water-stable aggregates; Soil basal respiration; Yield; Microorganisms; Plants; Aboveground biomass; Roots; USDA/WRB soil texture",
+   "lte_institution": "Wageningen University and Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Vercelli",
+   "lte_id": "BR-0639",
+   "lte_site": "Piedmont, NW Italy",
+   "lte_country": "Italy",
+   "lte_period": "2003-Finished",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 694,
+   "lte_coordinate": "precise",
+   "lte_parameters": "texture and water retention (once), bulk density, Total Carbon, Soil Organic Matter, Soil Organic Carbon, C/N ratio, Available Phosphorus, Total Cs, Ma, P, Na; Cation Exchange Capacity; pH water (every 3 years)",
+   "lte_institution": "Universita Degli Studi Di Torino",
+   "lte_reference": "Unknown",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Christgruen, Grundduengung im Gruenland",
+   "lte_id": "BR-0292",
+   "lte_site": "Christgruen",
+   "lte_country": "Germany",
+   "lte_period": "1997-Finished/2020",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1342,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, K, P; Soil: P, K",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Christgruen, Umweltbewusste Gruenlandbewirtschaftung",
+   "lte_id": "BR-0226",
+   "lte_site": "Christgruen",
+   "lte_country": "Germany",
+   "lte_period": "1999-Finished/2020",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1341,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, quality; Soil: nutrients",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Christgruen, Ueberpruefung der Kalkempfehlung fuer Gruenland",
+   "lte_id": "BR-0335",
+   "lte_site": "Christgruen",
+   "lte_country": "Germany",
+   "lte_period": "2003-Finished/2023",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1341,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, NPK; Soil: pH value",
+   "lte_institution": "Saechsisches Landesamt f. Umwelt, Landwirtschaft u. Geologie (LfULG)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Meckenheim, Strohduengung zu Getreide",
+   "lte_id": "BR-0342",
+   "lte_site": "Meckenheim",
+   "lte_country": "Germany",
+   "lte_period": "1958-Finished/1972",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1209,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "University of Bonn",
+   "lte_reference": "Hüging, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Experiment Zurich, SSO",
+   "lte_id": "BR-0576",
+   "lte_site": "Zurich",
+   "lte_country": "Switzerland",
+   "lte_period": "2014-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 902,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Total Phosphorus; Phytoavailable Phosphorus/ Extractable Phosphorus",
+   "lte_institution": "Agroscope and ETH",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0253",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Askov, The Askov Long-Term Experiments on Animal Manure and Mineral Fertilizers",
+   "lte_id": "BR-0081",
+   "lte_site": "Askov",
+   "lte_country": "Denmark",
+   "lte_period": "1894-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1766,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield; Soil: N, P, K, salt",
+   "lte_institution": "University of Aarhus, Faculty of Agricultural Sciences, Departement of Agroecology and Environment, Danmark",
+   "lte_reference": "Bai et al. 2018, Petersen et al. 2008",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Berlin-Dahlem, Statischer Dauerversuch Bodennutzung (BDa_D3)",
+   "lte_id": "BR-0372",
+   "lte_site": "Berlin-Dahlem",
+   "lte_country": "Germany",
+   "lte_period": "1923-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1561,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Corg Nt, P, K, Mg, pH value",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Thyrow, Statischer Bodenfruchtbarkeitsversuch (Thy_D6)",
+   "lte_id": "BR-0284",
+   "lte_site": "Thyrow",
+   "lte_country": "Germany",
+   "lte_period": "1938-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1538,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Corg, Nt",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "Schweitzer, pers. Kommunikation;",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Koenigsmoor/Nordheide, Kalkbedarf der Hochmoorkulturen",
+   "lte_id": "BR-0235",
+   "lte_site": "Koenigsmoor/Nordheide",
+   "lte_country": "Germany",
+   "lte_period": "1927-Finished/Before 1998",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1537,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: dry mass yield, N, P, K, Ca, plant community; Soil: pH value, lime requirement, P, K, N, C, ashes",
+   "lte_institution": "Niedersaechsisches Landesamt fuer Bodenforschung (NLfB)",
+   "lte_reference": "Schellberg, J. (2017). Pers. Communication.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Paulinenaue, Gruenlanddauerversuch (V102)",
+   "lte_id": "BR-0338",
+   "lte_site": "Paulinenaue",
+   "lte_country": "Germany",
+   "lte_period": "1961-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1563,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, N, P, K; Soil: TC, Nt, pH value",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "Behrendt, pers. Kommunikation 02.06.2017",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Muencheberg, Dauerduengungsversuch (V140)",
+   "lte_id": "BR-0377",
+   "lte_site": "Muencheberg",
+   "lte_country": "Germany",
+   "lte_period": "1963-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1595,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: yield, DM, N, P, K, Mg; Soil: Corg, TC, Nt, pH value, P, K, Mg",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "https://doi.org/10.20387/bonares-8fhj-r52g",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Teagasc, Cowlands Grassland P experiment",
+   "lte_id": "BR-0554",
+   "lte_site": "Teagasc, Johnstown Castle, Wexford",
+   "lte_country": "Ireland",
+   "lte_period": "1968-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1659,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Teagasc’s Oak Park, Crops Research Centre",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Lentfoehrden, Stroh-Stallmistversuch",
+   "lte_id": "BR-0313",
+   "lte_site": "Lentfoehrden",
+   "lte_country": "Germany",
+   "lte_period": "1953-Finished/2005",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1605,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: C, N, C/N ratio",
+   "lte_institution": "University of Kiel",
+   "lte_reference": "Kolbe, H. (2016). Pers. Communication.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Thyrow, Stroh- und N-Duengung in Fruchtfolgen mit unterschiedlichem Getreideanteil (Thy_D5)",
+   "lte_id": "BR-0380",
+   "lte_site": "Thyrow",
+   "lte_country": "Germany",
+   "lte_period": "1975-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1538,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Nt",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "Schweitzer, pers. Kommunikation; Vogel, H. and M. Baumecker (2017). Dauerfeldversuche in Thyrow. Retrieved 27.07.2018",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Box Plot Experiment in Grossbeeren",
+   "lte_id": "BR-0348",
+   "lte_site": "Grossbeeren",
+   "lte_country": "Germany",
+   "lte_period": "1972-Finished/2022",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1550,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, N, P, K, Mg; Soil: Corg, Nt, P, K, Mg, pH value",
+   "lte_institution": "Leibniz Institute of Vegetable and Ornamental Crops",
+   "lte_reference": "https://doi.org/10.20387/bonares-fd75-nca9",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Thyrow, Strohduengungsversuch (Thy_D2)",
+   "lte_id": "BR-0393",
+   "lte_site": "Thyrow",
+   "lte_country": "Germany",
+   "lte_period": "1961-Finished/2007",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1538,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Nt",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "Schweitzer, pers. Kommunikation",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Askov, Interactions between straw incorporation, catch crop growing and time of tillage in spring barley",
+   "lte_id": "BR-0084",
+   "lte_site": "Askov",
+   "lte_country": "Denmark",
+   "lte_period": "1980-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1765,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield, Soil:",
+   "lte_institution": "University of Aarhus, Faculty of Agricultural Sciences, Departement of Agroecology and Environment, Danmark",
+   "lte_reference": "Petersen et al. 2008",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Soil organic matter in a cereal only cropping system, R3-0020, Lönnstorp",
+   "lte_id": "BR-0661",
+   "lte_site": "Lönnstorp",
+   "lte_country": "Sweden",
+   "lte_period": "1980-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1868,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Soil organic matter, crop yields, phosphorus and potassium removal and replacement, nitrogen addition",
+   "lte_institution": "Swedish University of Agricultural Sciences (SLU)",
+   "lte_reference": "https://doi.org/10.1080/03650340214164",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Long-term experiment with sewage sludge, L3-0014, Petersborg",
+   "lte_id": "BR-0107",
+   "lte_site": "Petersborg",
+   "lte_country": "Sweden",
+   "lte_period": "1981-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1884,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: Yield; Soil:",
+   "lte_institution": "Hushållningssällskapet",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Long-term experiment with sewage sludge, L3-0014, Igelösa",
+   "lte_id": "BR-0106",
+   "lte_site": "Igelösa",
+   "lte_country": "Sweden",
+   "lte_period": "1981-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1886,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield; Soil:",
+   "lte_institution": "Hushållningssällskapet",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Nutrient leaching from a cereal crop rotation with pig slurry and cover crops, R0-8403, Mellby",
+   "lte_id": "BR-0581",
+   "lte_site": "Mellby",
+   "lte_country": "Sweden",
+   "lte_period": "1983-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1950,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Swedish University of Agricultural Science",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0047",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Thyrow, Statischer Versuch Bodennutzung (Thy_D3/1)",
+   "lte_id": "BR-0258",
+   "lte_site": "Thyrow",
+   "lte_country": "Germany",
+   "lte_period": "1937-Finished/1974",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1538,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Nt",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "Schweitzer, pers. Kommunikation",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Foulum, System research - organic matter level",
+   "lte_id": "BR-0087",
+   "lte_site": "Foulum",
+   "lte_country": "Denmark",
+   "lte_period": "1989-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1884,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Plant: Nutrients; Soil: Nutrients",
+   "lte_institution": "University of Aarhus, Faculty of Agricultural Sciences, Departement of Agroecology and Environment, Danmark",
+   "lte_reference": "Petersen et al. 2008",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Wales, Brignant",
+   "lte_id": "BR-0568",
+   "lte_site": "Wales",
+   "lte_country": "United Kingdom",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": "",
+   "lte_coordinate": "excluded_from_distance",
+   "lte_parameters": "Geophysical measurements (ERT, seismics); Yield; Grain Nitrogen uptake",
+   "lte_institution": "Aberystwyth University",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Guelzow, Fruchtfolgeversuch Bodenbearbeitung/organische Duengung Winterweizen (FF 2.1)",
+   "lte_id": "BR-0262",
+   "lte_site": "Guelzow",
+   "lte_country": "Germany",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1655,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, nutrient content, Mg; Soil: Nmin, macronutrients",
+   "lte_institution": "Landesforschungsanstalt fuer Landwirtschaft und Fischerei Mecklenburg-Vorpommern",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Guelzow, Fruchtfolgeversuch Bodenbearbeitung/organische Duengung Silomais (FF 2.2)",
+   "lte_id": "BR-0354",
+   "lte_site": "Guelzow",
+   "lte_country": "Germany",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1655,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, nutrient content, Mg; Soil: Nmin, macronutrients",
+   "lte_institution": "Landesforschungsanstalt fuer Landwirtschaft und Fischerei Mecklenburg-Vorpommern",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Guelzow, Fruchtfolgeversuch Bodenbearbeitung/organische Duengung Sommerweizen (FF 1.2)",
+   "lte_id": "BR-0223",
+   "lte_site": "Guelzow",
+   "lte_country": "Germany",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1656,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, nutrient content, Mg; Soil: Nmin, macronutrients",
+   "lte_institution": "Landesforschungsanstalt fuer Landwirtschaft und Fischerei Mecklenburg-Vorpommern",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Guelzow, Fruchtfolgeversuch Bodenbearbeitung/organische Duengung Winterraps (FF 1.1)",
+   "lte_id": "BR-0359",
+   "lte_site": "Guelzow",
+   "lte_country": "Germany",
+   "lte_period": "1994-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1656,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, nutrient content, Mg; Soil: Nmin, macronutrients",
+   "lte_institution": "Landesforschungsanstalt fuer Landwirtschaft und Fischerei Mecklenburg-Vorpommern",
+   "lte_reference": "Landesforschungsanstalt für Landwirtschaft und Fischerei (2016). Feldführer 2015/16 Pflanzenbau und Sortenwesen. Institut für Pflanzenproduktion und Betriebswirtschaft. Gülzow-Prüzen.",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Iden, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0218",
+   "lte_site": "Iden",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1547,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt",
+   "lte_reference": "Greiner, pers. Communication 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Iden, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0219",
+   "lte_site": "Iden",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1547,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt",
+   "lte_reference": "Greiner, pers. Communication 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Iden, Stickstoffduengung auf Gruenland",
+   "lte_id": "BR-0227",
+   "lte_site": "Iden",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1547,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, quality, weeds, diseases; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesanstalt fuer Landwirtschaft und Gartenbau Sachsen-Anhalt (LLG)",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Paulinenaue, Kaliumduengung auf Gruenland",
+   "lte_id": "BR-0370",
+   "lte_site": "Paulinenaue",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1562,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesamt fuer Laendliche Entwicklung, Landwirtschaft und Flurneuordnung",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Paulinenaue, Phosphorduengung auf Gruenland",
+   "lte_id": "BR-0328",
+   "lte_site": "Paulinenaue",
+   "lte_country": "Germany",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1563,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, feed quality (WEENDER), mineral nutrients, sward density; Soil: standard analyses, Nmin",
+   "lte_institution": "Landesamt fuer Laendliche Entwicklung, Landwirtschaft und Flurneuordnung",
+   "lte_reference": "Greiner, pers. Kommunikation 13.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Cukurova, Long term organic, and long-term P levels experiments",
+   "lte_id": "BR-0250",
+   "lte_site": "Cukurova University Research Farm, Adana-Turkey",
+   "lte_country": "Turkey",
+   "lte_period": "1996-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 2730,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: Phosphorus (P), pH",
+   "lte_institution": "University of Cukurova, Faculty of Agriculture, Department of Soil Science and Plant Nutrition",
+   "lte_reference": "(Ortas & Bykova, 2020), (Buto et al., 2016), (Ortas & Lal, 2012)",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Thyrow, Statischer Dauerfeldversuch Organische Duengung und Humusreproduktion (Thy_D3/2)",
+   "lte_id": "BR-0182",
+   "lte_site": "Thyrow",
+   "lte_country": "Germany",
+   "lte_period": "1975-Finished/2004",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1538,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield, DM, nutrient content; Soil: TC, Nt",
+   "lte_institution": "Humboldt University of Berlin",
+   "lte_reference": "Schweitzer, pers. Communication",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Organic farming",
+   "lte_id": "BR-0578",
+   "lte_site": "Unknown",
+   "lte_country": "Finland",
+   "lte_period": "2000-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": "",
+   "lte_coordinate": "excluded_from_distance",
+   "lte_parameters": "Extractable Sodium/Extractable Na; Water-extractable Phosphorus",
+   "lte_institution": "Unknown",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Dedelow, Organische Duengestoffe - Wirkung (V140/08)",
+   "lte_id": "BR-0384",
+   "lte_site": "Dedelow",
+   "lte_country": "Germany",
+   "lte_period": "1976-Finished/2001",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1664,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: emergence, density, plant developmental stages, pests, deseases, stability, yield structure",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Dedelow, Organische Duengestoffe - Wirkung (V140/07)",
+   "lte_id": "BR-0243",
+   "lte_site": "Dedelow",
+   "lte_country": "Germany",
+   "lte_period": "1976-Finished/2001",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1664,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: emergence, density, plant developmental stages, pests, deseases, stability, yield structure",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Dedelow, Organische Duengestoffe - Wirkung (V140/06)",
+   "lte_id": "BR-0334",
+   "lte_site": "Dedelow",
+   "lte_country": "Germany",
+   "lte_period": "1976-Finished/2001",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1664,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: emergence, density, plant developmental stages, pests, deseases, stability, yield structure",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Johnstown Castle, Cricket Field ph, P & K experiment",
+   "lte_id": "BR-0498",
+   "lte_site": "Johnstown Castle, Wexford",
+   "lte_country": "Ireland",
+   "lte_period": "2011-ongoing",
+   "shared_practices": [
+    "Fertilisation",
+    "Grassland"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1592,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Unknown",
+   "lte_institution": "Teagasc",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Dedelow, Organische Duengestoffe - Wirkung (V140/09)",
+   "lte_id": "BR-0397",
+   "lte_site": "Dedelow",
+   "lte_country": "Germany",
+   "lte_period": "?-Finished/2001",
+   "shared_practices": [
+    "Fertilisation",
+    "Organic amendments"
+   ],
+   "documented_needs": [],
+   "not_documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "distance_km": 1664,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: emergence, density, plant developmental stages, pests, deseases, stability, yield structure",
+   "lte_institution": "Leibniz Centre for Agricultural Landscape Research",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Köln, Fertiliser Cologne",
+   "lte_id": "BR-0457",
+   "lte_site": "Köln",
+   "lte_country": "Germany",
+   "lte_period": "1969-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1242,
+   "lte_coordinate": "precise",
+   "lte_parameters": "N2O/Nitrous oxide; pH; Macrofauna; Hymenoptera; Roots; Tea bag index; Leaf area index (LAI)",
+   "lte_institution": "Unknown",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0277",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Etzdorf, Zuckerruebenfruchtfolgeversuch",
+   "lte_id": "BR-0362",
+   "lte_site": "Etzdorf",
+   "lte_country": "Germany",
+   "lte_period": "1969-Finished/2019",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1408,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: yield; Soil: CO2 emissions, pore volume, contamination density",
+   "lte_institution": "Martin Luther University of Halle",
+   "lte_reference": "Eißner, pers. Kommunikation 19.12.16",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Melle, NPK-long-term fertilization experiment",
+   "lte_id": "BR-0047",
+   "lte_site": "Melle",
+   "lte_country": "Belgium",
+   "lte_period": "1983-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1227,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Yield; Soil: Nutrient availability, N-leaching",
+   "lte_institution": "Research Institute for Agriculture, Fisheries and Food (ILVO), Belgium",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Darmstadt1",
+   "lte_id": "BR-0460",
+   "lte_site": "Darmstadt",
+   "lte_country": "Germany",
+   "lte_period": "1985-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1155,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Texture; Aggregate stability, NH4+/Ammonia; Phospholipid fatty acids (PLFA); Yield, Aggregate stability; Total Nitrogen, Total Nitrogen; NO3-/Nitrate, NO3-/Nitrate, Phytoavailable Phosphorus/ Extractable Phosphorus",
+   "lte_institution": "Unknown",
+   "lte_reference": "EJP SOIL 7.3 v1 - e0241",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Oensingen, STYCS-OEN",
+   "lte_id": "BR-0527",
+   "lte_site": "Oensingen",
+   "lte_country": "Switzerland",
+   "lte_period": "1989-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 868,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Extractable Potassium; Total organic Carbon; Total Nitrogen; NH4+/Ammonia; NO3-/Nitrate; Potentially mineralizable Nitrogen; Phytoavailable Phosphorus/ Extractable Phosphorus; Exchangeable K+/Exchangeable Potassium; pH (water)",
+   "lte_institution": "Agroscope",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0248",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Zurich-Reckenholz, STYCS-REC",
+   "lte_id": "BR-0577",
+   "lte_site": "Zurich-Reckenholz",
+   "lte_country": "Switzerland",
+   "lte_period": "1989-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 906,
+   "lte_coordinate": "precise",
+   "lte_parameters": "pH (water); Yield; --- Biology ---; Total organic Carbon; Total Nitrogen; NH4+/Ammonia; NO3-/Nitrate; Potentially mineralizable Nitrogen; Phytoavailable Phosphorus/ Extractable Phosphorus; Exchangeable K+/Exchangeable Potassium; Total Copper/Cu; Total Chromium/Cr; Total Nickel; Total Zinc/Zn; Total Lead/Pb; Total Cadmium/Cd; Dissolved organic carbon/DOC; Bicarbonate-extractable Phosphorus / Olsen Phosphorus",
+   "lte_institution": "Agroscope",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0248",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Ellighausen, STYCS-ELL",
+   "lte_id": "BR-0464",
+   "lte_site": "Ellighausen",
+   "lte_country": "Switzerland",
+   "lte_period": "1989-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 945,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Phosphorus compounds; Yield; Plant Phosphorus uptake; Plant Nitrogen uptake; Total organic Carbon; Total Carbon; Total Nitrogen; pH (CaCl2); CaCO3/Calcium Carbonate; NH4+/Ammonia; NO3-/Nitrate; Phytoavailable Phosphorus/ Extractable Phosphorus; Extractable Potassium",
+   "lte_institution": "Agroscope",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0248",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Ascot, Pound Hill, Silwood Park",
+   "lte_id": "BR-0495",
+   "lte_site": "Imperial College London, Silwood Park Campus, SL5 7PY, Ascot Berkshire",
+   "lte_country": "United Kingdom",
+   "lte_period": "1991-ongoing",
+   "shared_practices": [
+    "Grassland"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1326,
+   "lte_coordinate": "precise",
+   "lte_parameters": "O2/CO2 concenteration in soil air; Geophysical measurements (ERT, seismics)",
+   "lte_institution": "Imperial College London",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Boutersem",
+   "lte_id": "BR-0449",
+   "lte_site": "Boutersem",
+   "lte_country": "Belgium",
+   "lte_period": "1997-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1211,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Total Carbon; Total organic Carbon; Total Nitrogen; Yield; Phytoavailable Phosphorus/ Extractable Phosphorus; Extractable Potassium; Extractable Magnesium; Soil organic matter; C:N ratio; Total Copper/Cu; Total Zinc/Zn; Total Boron; Total Iron/Fe; Total Mangenese/Mn; Nitrogen compounds; Total plant tissue Nitrogen; pH (KCl); Dryweight; NO3-/Nitrate",
+   "lte_institution": "Soil Service of Belgium",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Bingen-Buedesheim, Bodenbearbeitungsversuch am Galgenberg",
+   "lte_id": "BR-0390",
+   "lte_site": "Bingen-Buedesheim",
+   "lte_country": "Germany",
+   "lte_period": "1998-ongoing",
+   "shared_practices": [
+    "Organic amendments"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1153,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Plant: Grain yield, net sugar yield; Soil: Corg, Ct, calcium carbonate, Nt, coefficient of permeability, dB, macropores, medium pores, \r\n CAL-P, CAL-K, water content, pH, earthworm abundance and mass, N2O, CH4, Nmic",
+   "lte_institution": "University of Applied Sciences Bingen",
+   "lte_reference": "Appel, pers. Kommunikation 15.03.2019",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Experiment Zurich, FAST",
+   "lte_id": "BR-0575",
+   "lte_site": "Zurich",
+   "lte_country": "Switzerland",
+   "lte_period": "2009-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 883,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Beta-glucosidase; Alkaline phosphatase; Urease; Phospholipid fatty acids (PLFA); Total organic Carbon; Water-extractable Carbon/Water-soluble Carbon; Soil basal respiration; pH; pH (water); Soil organic matter; Reference bulk density; Runoff depth; Sediment loss; Water-stable aggregates; Soil respiration; Mineral Nitrogen/Inorganic Nitrogen; N2O/Nitrous oxide; CH4 flux/Methane flux; Yield; Penetration resistance; Soil temperature; Volumetric water content; Total Nitrogen; Total Phosphorus; Total Potassium/Total K; Mineral Phosphorus; Extractable Potassium; Total Carbon; Dryweight; NO2-/Nitrite",
+   "lte_institution": "Agroscope",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0251",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Estrées-Mons, INRAE SOERE ACBB \"Mons\"",
+   "lte_id": "BR-0465",
+   "lte_site": "Estrées-Mons",
+   "lte_country": "France",
+   "lte_period": "2010-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1106,
+   "lte_coordinate": "approximate",
+   "lte_parameters": "Phosphorus compounds; Other chemical elements; Adsorption complex; pH; Plants; Enzyme activity; 16S/18S; Microbial biomass Nitrogen; Microbial biomass Carbon; Microbial biomass Phosphorus; Total organic Carbon; Dissolved organic carbon/DOC; Organic matter extracted by KMNO4; CO2 fluxes/Carbon Dioxide fluxes; Total dissolved Nitrogen; N2O/Nitrous oxide",
+   "lte_institution": "INRAE",
+   "lte_reference": "EJP SOIL 7.3 v1 - 0228",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "Merelbeke, BOPACT",
+   "lte_id": "BR-0516",
+   "lte_site": "Merelbeke",
+   "lte_country": "Belgium",
+   "lte_period": "2010-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1228,
+   "lte_coordinate": "precise",
+   "lte_parameters": "NO3-/Nitrate; Total organic Carbon; pH (KCl); Texture; Phytoavailable Phosphorus/ Extractable Phosphorus; Extractable Potassium; Extractable Magnesium",
+   "lte_institution": "ILVO",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "AKHWA",
+   "lte_id": "BR-0589",
+   "lte_site": "Neu Eichenberg",
+   "lte_country": "Germany",
+   "lte_period": "2010-ongoing",
+   "shared_practices": [
+    "Organic amendments"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 1350,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Water retention curve, Saturated hydraulic conductivity, Penetration resistance, Shearing resistance, Aggregate stability, Soil moisture content and soil temperature (0.00-0.90 m depth), Weather monitoring\r\nNitrite and nitrate in the drainage (0.90 m depth), Hydrus Models, Nmin, Extended Spade Diagnosis, Plant Health, Root length density, Soil Biology, Cmic, Nmic, Basal Respiration, Weed density and composition\r\nCorg, Yield and Yield parameters, Mycorrhiza, Leafe Sap Analysis, Root Architecture",
+   "lte_institution": "University Kassel",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  },
+  {
+   "tier": "B",
+   "living_lab": "Menorca Living Soil",
+   "ll_id": "GOV-03",
+   "ll_country": "Spain",
+   "ll_location_class": "documented_region",
+   "lte": "LTE Skriveri parish, Sidrabini",
+   "lte_id": "BR-0550",
+   "lte_site": "Skriveri parish, Aizkraukle county, LV-5125",
+   "lte_country": "Latvia",
+   "lte_period": "1981-ongoing",
+   "shared_practices": [
+    "Fertilisation"
+   ],
+   "documented_needs": [
+    "Nutrient losses, leaching & GHG emissions"
+   ],
+   "not_documented_needs": [],
+   "distance_km": 2405,
+   "lte_coordinate": "precise",
+   "lte_parameters": "Grain Nitrogen uptake; Aboveground biomass; Biomass Nitrogen; Root size distribution; Clitellata/Oligochaeta/Earthworms; Total organic Carbon; Dissolved organic Nitrogen; pH; Total Phosphorus; Phytoavailable Phosphorus/ Extractable Phosphorus; Penetration resistance; Spade Test; Weed as Bioindicators; Total Carbon; Soil organic matter; Total Nitrogen; Exchangeable K+/Exchangeable Potassium; Mesofauna; Microfauna; Yield; Mineral Nitrogen/Inorganic Nitrogen; pH (water); C:N ratio; Abundance; Species diversity; Species richness; Shannon index; Pilous evenness; Functional diversity; Water-extractable Phosphorus; Extractable Potassium; Extractable Calcium; Extractable Magnesium; Exchangeable Na+; Organic matter extracted by KMNO4; Net ecosystem CO2 exchange; Photosynthesis; Total Iron/Fe; Total Copper/Cu; Total Zinc/Zn; Total Mangenese/Mn; Total Boron; Total Calcium; Total Sodium/Total Na; Extractable Sodium/Extractable Na; Cation exchange capacity; Base saturation; Texture; Sand content; Silt content; Clay content; Electrical conductivity; CaCO3/Calcium Carbonate; pH (KCl)",
+   "lte_institution": "Unknown",
+   "lte_reference": "",
+   "lte_source": "BonaRes LTE Overview Map"
+  }
+ ],
+ "focus_link": {
+  "tier": "A",
+  "living_lab": "Menorca Living Soil",
+  "ll_id": "GOV-03",
+  "ll_country": "Spain",
+  "ll_location_class": "documented_region",
+  "lte": "LTE Darmstadt, Langzeit-Duengungsversuch",
+  "lte_id": "BR-0232",
+  "lte_site": "Darmstadt",
+  "lte_country": "Germany",
+  "lte_period": "1980-Finished/2009",
+  "shared_practices": [
+   "Fertilisation",
+   "Organic amendments"
+  ],
+  "documented_needs": [
+   "Nutrient losses, leaching & GHG emissions"
+  ],
+  "not_documented_needs": [],
+  "distance_km": 1155,
+  "lte_coordinate": "approximate",
+  "lte_parameters": "Plant: yield; Soil: humus content and quality, Corg, Cmik, microbial activity (C, N, P, S), dehydrogenase activity, arbuscular mycorrhiza, ergosterol, N2O-emissions",
+  "lte_institution": "Forschungsring fuer Biologisch-Dynamische Wirtschaftsweise e.V., Darmstadt",
+  "lte_reference": "(Körschens, 1994), (Raupp, 2006), (Rex, 2000), (Sradnick et al., 2014), (Urbatzka et al., 2011), (Umweltbundesamt, 2008)",
+  "lte_source": "BonaRes LTE Overview Map"
+ },
+ "stakeholder_inputs": [
+  {
+   "uid": "mxor01pww7js",
+   "ll": "GOV-03",
+   "role": "farmer",
+   "type": "intervention",
+   "practice": "ORGAM",
+   "outcome": "LOSS",
+   "conf": "observed locally",
+   "text": "Composted dairy manure applied before autumn rains instead of raw slurry; farmers report fewer runoff events.",
+   "date": "2026-12-15",
+   "status": "stakeholder_input_unverified"
+  },
+  {
+   "uid": "mxor01wt5la5",
+   "ll": "GOV-03",
+   "role": "policy",
+   "type": "priority",
+   "practice": "FERT",
+   "outcome": "LOSS",
+   "conf": "observed locally",
+   "text": "Groundwater nitrate limits on Menorca require evidence for reduced mineral N.",
+   "date": "2026-12-15",
+   "status": "stakeholder_input_unverified"
+  }
+ ],
+ "caveat": "Candidate thematic connections from metadata; not proven transferability or existing collaboration."
+}
