@@ -17,12 +17,13 @@
     <button class="nav" data-view="explore" aria-current="page"><b>01</b><span>Explore Europe</span></button>
     <button class="nav" data-view="intel"><b>02</b><span>Transfer intelligence</span></button>
     <button class="nav" data-view="codesign"><b>03</b><span>Living Lab co-design</span></button>
-    <button class="nav" data-view="agent"><b>04</b><span>Research assistant</span></button>
+    <button class="nav" data-view="agent"><b>04</b><span>Participatory Research Agent</span></button>
     <button class="nav" data-view="brief"><b>05</b><span>Evidence briefing</span></button>
     <button class="nav" data-view="methods"><b>06</b><span>Data &amp; methods</span></button>
     <div class="rail-foot">
       <div id="railCounts"></div>
       <div class="rail-note">Lines show <em>candidate thematic knowledge connections</em> derived from metadata — not proven transferability or existing collaboration.</div>
+      <div class="site-copyright">© 2026 Cenk Dönmez<br><span>LTE2LL research software · <a href="LICENSE" target="_blank" rel="noopener">MIT code licence</a></span></div>
     </div>
   </nav>
 
@@ -167,15 +168,15 @@
     </section>
 
     <!-- 04 AGENT -->
-    <section class="view" id="view-agent" hidden aria-label="Research assistant">
+    <section class="view" id="view-agent" hidden aria-label="Participatory Research Agent">
       <div class="view-head">
-        <h1>Research assistant</h1>
-        <p><b>Local, rule-based assistant.</b> It parses your question with keyword rules (countries, Living Labs, LTE sites, practice and outcome vocabulary), runs the same application functions you can use manually — filter, select, rank links, open views — and explains the evidence limits. It does not call any AI service and does not generate new evidence.</p>
+        <h1>Participatory Research Agent</h1>
+        <p><b>Local, rule-based research agent.</b> It parses your question with keyword rules (countries, Living Labs, LTE sites, practice and outcome vocabulary), runs the same application functions you can use manually — filter, select, rank links, open views — and explains the evidence limits. It does not call any AI service and does not generate new evidence.</p>
       </div>
       <div class="agent-grid">
         <article class="panel agent-panel">
           <div id="agentLog" class="agent-log" aria-live="polite"></div>
-          <form id="agentForm" class="agent-form"><input id="agentInput" type="text" placeholder="e.g. Which LTEs could inform the Menorca Living Lab on manure and nutrient losses?" aria-label="Question to the research assistant"><button class="btn" type="submit">Run</button></form>
+          <form id="agentForm" class="agent-form"><input id="agentInput" type="text" placeholder="e.g. Which LTEs could inform the Menorca Living Lab on manure and nutrient losses?" aria-label="Question to the participatory research agent"><button class="btn" type="submit">Run</button></form>
           <div class="suggest" id="agentSuggest"></div>
         </article>
         <article class="panel">
