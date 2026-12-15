@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LTE2LL v1.0 · Long-Term Experiments ↔ Living Labs</title>
+<meta name="description" content="Geospatial workbench linking European long-term agricultural field experiments (LTEs) and soil Living Labs (LLs): candidate knowledge connections, evidence matrices, co-design and evidence briefings.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <nav class="rail" aria-label="Workspaces">
+    <div class="brand"><span class="b1">LTE</span><span class="b2">2</span><span class="b1">LL</span><small>v1.0</small></div>
+    <div class="rail-sub">Long-term experiments<br>↔ Living Labs</div>
+    <button class="nav" data-view="explore" aria-current="page"><b>01</b><span>Explore Europe</span></button>
+    <button class="nav" data-view="intel"><b>02</b><span>Transfer intelligence</span></button>
+    <button class="nav" data-view="codesign"><b>03</b><span>Living Lab co-design</span></button>
+    <button class="nav" data-view="agent"><b>04</b><span>Research assistant</span></button>
+    <button class="nav" data-view="brief"><b>05</b><span>Evidence briefing</span></button>
+    <button class="nav" data-view="methods"><b>06</b><span>Data &amp; methods</span></button>
+    <div class="rail-foot">
+      <div id="railCounts"></div>
+      <div class="rail-note">Lines show <em>candidate thematic knowledge connections</em> derived from metadata — not proven transferability or existing collaboration.</div>
+    </div>
+  </nav>
+
+  <div class="main">
+    <header class="toolbar" role="region" aria-label="Analysis scope">
+      <div class="tb-group">
+        <label class="tb-label" for="countryBtn">Countries</label>
+        <div class="country-picker">
+          <button id="countryBtn" class="tb-btn" aria-haspopup="listbox" aria-expanded="false"><span id="countryBtnText">All Europe</span> ▾</button>
+          <div id="countryMenu" class="menu" hidden>
+            <div class="menu-head"><input id="countrySearch" type="search" placeholder="Filter countries…" aria-label="Filter countries"><button id="countryAll" class="link-btn" type="button">All Europe</button></div>
+            <div id="countryList" class="menu-list" role="listbox" aria-multiselectable="true"></div>
+          </div>
+        </div>
+        <div id="countryChips" class="chips"></div>
+      </div>
+      <div class="tb-group">
+        <label class="tb-label" for="linkRange">Link search range</label>
+        <select id="linkRange" class="tb-select" title="Where candidate partners are searched for a selected site">
+          <option value="europe">All Europe</option>
+          <option value="selected">Selected countries only</option>
+          <option value="same">Same country only</option>
+        </select>
+      </div>
+      <div class="tb-group">
+        <label class="tb-label" for="tierFilter">Link strength</label>
+        <select id="tierFilter" class="tb-select" title="Minimum thematic-overlap tier">
+          <option value="B">Tiers A–B</option>
+          <option value="A">Tier A only</option>
+          <option value="C">Tiers A–C</option>
+        </select>
+      </div>
+      <div class="tb-group grow"><span id="scopeLine" class="scope-line"></span></div>
+      <button id="resetAll" class="tb-btn ghost" title="Reset selection and filters">Reset</button>
+    </header>
+
+    <!-- 01 EXPLORE -->
+    <section class="view" id="view-explore" aria-label="Explore Europe">
+      <div class="explore-grid">
+        <div class="map-col">
+          <div id="map" role="application" aria-label="Map of European LTEs and Living Labs in ETRS89-LAEA (EPSG:3035)"></div>
+          <div class="map-status">
+            <span>CRS <b>EPSG:3035</b> ETRS89-LAEA</span>
+            <span id="cursorCoord" class="mono">—</span>
+            <span id="mapCounts"></span>
+            <span id="cellFilterBadge" hidden></span>
+          </div>
+        </div>
+        <aside class="inspector" id="inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- 02 TRANSFER INTELLIGENCE -->
+    <section class="view" id="view-intel" hidden aria-label="Transfer intelligence">
+      <div class="view-head">
+        <h1>Transfer intelligence</h1>
+        <p>Evidence supply, Living Lab demand and candidate knowledge pathways for the current scope (<span class="scope-ref"></span>). All counts are numbers of <em>records</em> in the metadata — not effect sizes.</p>
+      </div>
+      <div class="intel-grid">
+        <article class="panel span2">
+          <div class="panel-head"><h2>Knowledge pathways</h2>
+            <div class="seg" role="tablist" aria-label="Sankey direction">
+              <button role="tab" data-dir="fwd" aria-selected="true">LTE → LL</button>
+              <button role="tab" data-dir="rev" aria-selected="false">LL → LTE</button>
+            </div>
+          </div>
+          <p class="panel-note" id="sankeyNote"></p>
+          <div id="sankey" class="sankey"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>Practice–outcome evidence matrix</h2></div>
+          <p class="panel-note">Cell = number of LTEs in scope whose metadata lists the practice <em>and</em> documents the outcome among its measured parameters. Click a cell to filter the map.</p>
+          <div id="poMatrix" class="matrix-wrap"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>European evidence supply</h2></div>
+          <p class="panel-note">LTE records per country and practice theme (in scope). Click a cell to filter the map.</p>
+          <div id="supplyMatrix" class="matrix-wrap"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>Living Lab demand vs. LTE supply</h2></div>
+          <p class="panel-note">Bars: Living Labs naming a practice theme (teal) and LTEs testing it (blue), within scope.</p>
+          <div id="demandChart"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>Country knowledge exchange</h2></div>
+          <p class="panel-note">Candidate links (tier filter applied, best links per LL) from LL country (rows) to LTE country (columns).</p>
+          <div id="exchangeMatrix" class="matrix-wrap"></div>
+        </article>
+        <article class="panel span2">
+          <div class="panel-head"><h2>Evidence and research-gap assessment</h2></div>
+          <div id="gapTable"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 CO-DESIGN -->
+    <section class="view" id="view-codesign" hidden aria-label="Living Lab co-design">
+      <div class="view-head">
+        <h1>Living Lab co-design</h1>
+        <p>Record structured local knowledge from five stakeholder perspectives, turn it into actionable research questions and draft a joint LTE–LL protocol. Inputs are stored in this browser only and are always labelled <span class="badge stake">stakeholder input · not verified evidence</span>.</p>
+      </div>
+      <div class="cd-grid">
+        <article class="panel">
+          <div class="panel-head"><h2>Context</h2></div>
+          <label class="fld">Living Lab<select id="cdLL"></select></label>
+          <div id="cdLLsummary" class="small"></div>
+          <div class="seg roles" id="cdRoles" role="tablist" aria-label="Stakeholder perspective"></div>
+          <div id="cdRolePrompts" class="prompts"></div>
+          <form id="cdForm" class="cd-form" autocomplete="off">
+            <div class="row2">
+              <label class="fld">Input type<select id="cdType">
+                <option value="priority">Local research priority</option>
+                <option value="intervention">Untested intervention / practice idea</option>
+                <option value="constraint">Feasibility constraint</option>
+                <option value="monitoring">Monitoring capacity or gap</option>
+                <option value="knowledge">Local / practical knowledge</option>
+                <option value="question">Question to LTE researchers</option>
+              </select></label>
+              <label class="fld">Practice theme<select id="cdPractice"></select></label>
+            </div>
+            <div class="row2">
+              <label class="fld">Outcome of interest<select id="cdOutcome"></select></label>
+              <label class="fld">Stated confidence<select id="cdConf"><option>observed locally</option><option>widely held view</option><option>hypothesis</option></select></label>
+            </div>
+            <label class="fld">Statement<textarea id="cdText" rows="3" required placeholder="e.g. Slurry is applied in spring on heavy clay; compaction after wet springs limits grass yields."></textarea></label>
+            <button class="btn" type="submit">Add stakeholder input</button>
+          </form>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>Recorded inputs</h2><div><button class="btn ghost sm" id="cdExportInputs">Export JSON</button> <button class="btn ghost sm" id="cdClear">Clear for this LL</button></div></div>
+          <div id="cdInputs"></div>
+          <div class="panel-head"><h2>Actionable research questions</h2></div>
+          <div id="cdQuestions"></div>
+        </article>
+        <article class="panel span2">
+          <div class="panel-head"><h2>Joint protocol draft</h2>
+            <div><label class="inline">Candidate LTE <select id="cdLTE"></select></label> <button class="btn sm" id="cdMakeProtocol">Draft protocol</button> <button class="btn ghost sm" id="cdExportProtocol">Export Markdown</button></div></div>
+          <div id="cdProtocol" class="doc"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 AGENT -->
+    <section class="view" id="view-agent" hidden aria-label="Research assistant">
+      <div class="view-head">
+        <h1>Research assistant</h1>
+        <p><b>Local, rule-based assistant.</b> It parses your question with keyword rules (countries, Living Labs, LTE sites, practice and outcome vocabulary), runs the same application functions you can use manually — filter, select, rank links, open views — and explains the evidence limits. It does not call any AI service and does not generate new evidence.</p>
+      </div>
+      <div class="agent-grid">
+        <article class="panel agent-panel">
+          <div id="agentLog" class="agent-log" aria-live="polite"></div>
+          <form id="agentForm" class="agent-form"><input id="agentInput" type="text" placeholder="e.g. Which LTEs could inform the Menorca Living Lab on manure and nutrient losses?" aria-label="Question to the research assistant"><button class="btn" type="submit">Run</button></form>
+          <div class="suggest" id="agentSuggest"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><h2>What it can do</h2></div>
+          <ul class="small tight">
+            <li><b>Filter</b> — “show LTEs in Poland and Czechia”, “tillage experiments in Germany”</li>
+            <li><b>Select &amp; rank</b> — “candidate LTEs for Havelland”, “which Living Labs could use Bad Lauchstädt?”</li>
+            <li><b>Reverse direction</b> — “what can the Lesvos LL contribute to LTE research?”</li>
+            <li><b>Analyse</b> — “show the evidence gaps for SOC”, “open the knowledge pathways”</li>
+            <li><b>Explain</b> — “why is this link proposed?”, “what is uncertain?”</li>
+            <li><b>Report</b> — “prepare a briefing”</li>
+          </ul>
+          <p class="small muted">Every answer lists the actions it executed so you can reproduce them manually.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 BRIEFING -->
+    <section class="view" id="view-brief" hidden aria-label="Evidence briefing">
+      <div class="view-head row">
+        <div><h1>Evidence briefing</h1><p>Source-traceable summary of the current selection for researchers, Living Lab coordinators and policy/funding stakeholders.</p></div>
+        <div class="brief-actions"><button class="btn" id="briefMd">Markdown</button><button class="btn ghost" id="briefJson">JSON</button><button class="btn ghost" id="briefCsv">Links CSV</button><button class="btn ghost" id="briefPrint">Print / PDF</button></div>
+      </div>
+      <div id="briefing" class="doc brief"></div>
+    </section>
+
+    <!-- 06 METHODS -->
+    <section class="view" id="view-methods" hidden aria-label="Data and methods">
+      <div class="view-head"><h1>Data &amp; methods</h1><p>Sources, coordinate verification, matching rules and definitions of every displayed quantity.</p></div>
+      <div id="methods" class="doc"></div>
+    </section>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/proj4/proj4.js"></script>
+<script src="vendor/proj4/proj4leaflet.js"></script>
+<script src="vendor/d3/d3.min.js"></script>
+<script src="vendor/d3/d3-sankey.min.js"></script>
+<script src="data/basemap_europe.js"></script>
+<script src="data/lte2ll_data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/match.js"></script>
+<script src="js/map.js"></script>
+<script src="js/inspector.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/codesign.js"></script>
+<script src="js/agent.js"></script>
+<script src="js/briefing.js"></script>
+<script src="js/methods.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
