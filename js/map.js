@@ -103,10 +103,10 @@
       onAdd() {
         const d = L.DomUtil.create('div', 'layer-ctl');
         d.innerHTML = `<button class="lc-toggle" type="button" aria-expanded="true">Layers ▾</button><div class="lc-body">
-          <label><input type="checkbox" data-l="lte" checked><i class="lg lg-lte"></i>All European LTEs</label>
-          <label><input type="checkbox" data-l="ll" checked><i class="lg lg-ll"></i>Living Labs</label>
-          <label><input type="checkbox" data-l="lh"><i class="lg lg-lh"></i>Lighthouses (PREPSOIL)</label>
-          <label><input type="checkbox" data-l="es"><i class="lg lg-es"></i>Experimentation sites (PREPSOIL)</label>
+          <label><input type="checkbox" data-l="lte" checked><i class="lg lg-lte"></i>All European LTEs (@BonaRes)</label>
+          <label><input type="checkbox" data-l="ll" checked><i class="lg lg-ll"></i>Living Labs (@PREPSOIL &amp; partner projects)</label>
+          <label><input type="checkbox" data-l="lh"><i class="lg lg-lh"></i>Lighthouses (@PREPSOIL)</label>
+          <label><input type="checkbox" data-l="es"><i class="lg lg-es"></i>Experimentation sites (@PREPSOIL)</label>
           <label><input type="checkbox" data-l="links" checked><i class="lg lg-link"></i>Candidate connections</label>
           <label><input type="checkbox" data-l="matched"><i class="lg lg-matched"></i>Matched sites only</label>
           <label><input type="checkbox" data-l="regions" checked><i class="lg lg-region"></i>LL regions (polygons)</label>
