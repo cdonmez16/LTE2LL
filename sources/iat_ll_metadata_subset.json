@@ -1,0 +1,128 @@
+{
+ "source": "https://github.com/iat-dml/living-lab-explorer (app/public/data/ll_metadata.json, commit 999bbc8294f0aadec196761eeb2e18e95e048412, 2026-12-15); dashboard https://iat-dml.github.io/living-lab-explorer/",
+ "records": {
+  "east-brandenburg": {
+   "name_en": "East Brandenburg",
+   "name_de": "Ost-Brandenburg",
+   "tagline_en": "Multifunctional and diverse arable farming systems",
+   "nuts3": [
+    "DE409"
+   ],
+   "region": "Brandenburg",
+   "narrative_challenges_en": {
+    "agriculture": "Greater irrigation demand and competition for scarce water resources. Reduced crop productivity and stability under intensifying climate stress. High adaptation pressure on farmers, requiring new practices and investments. Competition for land between agriculture and renewable energy expansion. Decline in livestock diversity (pigs, cattle, sheep, goats). Limited horticulture and specialized crop production (low diversification). Balancing organic and conventional farming practices while maintaining productivity.",
+    "climate": "Increasing temperatures and more frequent heat extremes. Longer and more frequent periods of drought, particularly in spring and summer, combined with increasing variability in precipitation. More frequent extreme weather events, including heavy rainfall, storms and hail, increase uncertainty for land use and agricultural production. Overall, declining water availability and increasing climate variability create growing pressure on regional land and water management.",
+    "economic": "Agriculture and peripheral industries generate limited regional value creation. Weak local processing and value-adding facilities limits regional economic integration, many areas faced a decline of traditional manufacturing and industrial sites. Skilled labor shortage (Fachkräftemangel) compounded by competition with Berlin’s dynamic job market",
+    "landscape": "Biodiversity decline in agricultural landscapes (e.g., drying of breeding habitats for amphibians). Land ownership: much farmland not owned by farmers.",
+    "soil": ""
+   },
+   "narrative_about_en": {
+    "agriculture": "Main crops: winter grain, maize for silage/energy, winter rapeseed, Other land uses: horticulture and seed/plant cultivation minimal; permanent grassland. Animal husbandry: poultry most common; pigs, cattle, sheep, goats declining.",
+    "climate": "Continuous warming trend observed since 1881: +1.3 °C increase in mean annual temperature to date. Short-term climate projections (2021–2050): Additional warming of +1.1 to +1.5 °C. Shift in climate extremes: More hot summer days, Fewer frost days, hail and storm, spring drought increases expected in eastern Brandenburg due to stronger continental influence",
+    "economic": "Higher population density and employment near Berlin; commuter flows mainly from eastern border toward Berlin, Low population density, aging population, and outmigration of young people reduce workforce availability. Employment structure: Predominantly services (tourism, healthcare, social services), followed by manufacturing/trades; agriculture employs only a small number of people despite large land areas. Economic hubs: Tesla Gigafactory and Berlin-Brandenburg Airport (LOS) attract businesses; Berlin metro area provides market opportunities. Growth trends: Commercial development and employment expected to increase. Tourism: Driven by nature parks, protected areas, and spa towns.",
+    "landscape": "Lowland region shaped by multiple ice age glaciations. Minimal elevation differences with predominantly flat terrain with Oderbruch as a wide river valley shaped by glacial meltwater",
+    "soil": "Predominantly sandy and loamy-sandy soils with low to moderate natural fertility and limited water-holding capacity. Strong spatial heterogeneity due to the glacial landscape, with more fertile soils in selected areas such as the Oderbruch. Generally low soil quality, with Müncheberger soil ratings often below 50 points."
+   }
+  },
+  "havelland": {
+   "name_en": "Havelland",
+   "name_de": "Havelland",
+   "tagline_en": "Climate protection and grassland use in fenland regions",
+   "nuts3": [
+    "DE408"
+   ],
+   "region": "Brandenburg",
+   "narrative_challenges_en": {
+    "agriculture": "Agriculture in the Havelland district is characterised by location and land conditions (wetlands, predominance of grassland, varying soil quality) and is simultaneously subject to growing external demands (animal welfare, biodiversity, environmental protection, economic efficiency, climate change, and in the east of the region: land use pressure from competing land users). The combination of different uses (arable land, grassland, animal husbandry) and coordination with water/soil/nature conservation associations make the situation complex. Water management requirements clash with outdated water regulation technology.",
+    "climate": "Due to increasing evaporation, the climatic water balance in the area under consideration is generally deteriorating. This is particularly evident in summer and is a development that will become increasingly significant in the future. In the Havelland region, too, annual precipitation is increasingly concentrated in heavy rain events, which are interrupted by ever-longer periods of drought.",
+    "economic": "Agriculture in the Havelland region is undergoing structural change. The region’s traditional extensive grassland farming, with its livestock herds, is in a phase of decline. New, lucrative business models for managing wet meadows are being sought. Successors are urgently needed for the farm operations—some of which are very large—that date back to the GDR era. The market advantages offered by the nearby Berlin metropolitan region for increased regional production and sales are not yet being fully exploited.",
+    "landscape": "The farms in the Havelland region—some of which date back to the GDR era—have led to the development of large-scale field units; these tend to go hand in hand with the emergence of monocultures and weaken the resilience of landscapes. From a resilience perspective, greater landscape structuring should be pursued. In many places, the infrastructure for regulating water levels in the landscape is not intact.",
+    "soil": "As in other German regions, the soils of the agricultural areas in the Havelland are also affected by degradation. In many places, the peat soils have been irreversibly degraded as a result of decades of landscape drainage."
+   },
+   "narrative_about_en": {
+    "agriculture": "Agriculture and livestock farming characterise large areas of the Havelland region. Over 80% of agricultural land is farmed by businesses, who own more than 100 ha farmland each. Small businesses account for just 3.6% of the area. Due to the high proportion of grassland in the region, cattle, horse and sheep farming are particularly important. A wide variety of crops are grown, from rye and barley to maize, potatoes, high-quality wheat and beet. Parts of the Havelländische Luch are also attractive for arable farming due to their proximity to groundwater.",
+    "climate": "The Havelland district is still considered part of the North-East German lowlands, with influences of maritime climates. Summers are relatively warm, and summer precipitation levels of 250-350 mm are slightly higher than during the rest of the year. In winter, which can be considered mild to moderately cold on average, there are more days with precipitation than in summer, but with lower total precipitation levels.",
+    "economic": "The socio-economic situation of the Havelland region is strongly influenced by its proximity to Berlin, with the eastern part of the region, which is close to the city, differing significantly from the rural western part. The population and building density is much higher in the east. The towns of Falkensee and Nauen, which are close to Berlin, have grown rapidly in recent years, and the district is among the top 15 in Germany in terms of positive net migration. Most industrial companies (especially in the logistics sector) are also located in the east of the district. The importance of tourism (especially water tourism) has increased recently. The unemployment rate is relatively low compared to the rest of the state. However, household incomes are among the lowest in Germany.",
+    "landscape": "Extensive glacial valleys dominate the landscape of the Havelland. Plateaus (such as the Nauener Plateau) rise from these valleys like islands, most of which are topped by ground moraines. Extensive meadows in the lowlands contrast with farmland and forests on the higher elevations (so-called “Ländchen”). The mosaic-like juxtaposition of island-like plateaus and extensive lowland stretches defines the character of this natural region. The mostly gently undulating plateaus stand out clearly from the surrounding lowlands.",
+    "soil": "Havelland is classified as part of the North German inland lowlands and has sandy, diluvial soils. The quality of the arable soil increases from west to east. The Havelland region still has approximately 28,000 hectares of peatland. Compared to the rest of Germany, nitrate contamination of the soil is relatively low."
+   }
+  },
+  "hessian-low-mountain": {
+   "name_en": "Hessian Low Mountain Range",
+   "name_de": "Hessisches Mittelgebirge",
+   "tagline_en": "Integrated plant-animal agricultural systems",
+   "nuts3": [
+    "DE722",
+    "DE723",
+    "DE725"
+   ],
+   "region": "Hesse",
+   "narrative_challenges_en": {
+    "agriculture": "Feed production problematic (soil unsuitable for cultivation), therefore predominantly grassland farming. Decline in dairy farming (-6% dairy cows, -14% farms). Competition for land with energy production (wind power, photovoltaics)",
+    "climate": "In the low mountain ranges, heavy rainfall events are becoming more frequent and there are a greater number of hot days. This can have a detrimental effect on forage production.",
+    "economic": "Sales market for products (milk, meat, etc.) located far away, lower direct marketing opportunities, Long distances to slaughterhouses and processing companies. Shortage of workers due to migration and ageing population.",
+    "landscape": "Peripheral areas are under considerable pressure due to the construction of wind farms and solar power plants. The use of large areas of land is restricted by nature conservation legislation (e.g. Natura 2000). The decline in the number of full-time and, in particular, part-time farmers will result in a change to the landscape, leading to more uniform structures.",
+    "soil": "Soil erosion during heavy rainfall, locally shallow non arable soils"
+   },
+   "narrative_about_en": {
+    "agriculture": "Comparatively high livestock density. High proportion of grassland. High proportion of forest. Relatively small farm sizes and field sizes",
+    "climate": "Where low mountain ranges are aligned with the prevailing wind direction, heavy orographic rainfall is to be expected, whilst precipitation is lower in the lee of the mountains. Temperatures are lower here than on the plains. Snow cover in winter is deeper and lasts longer than in the lowlands.",
+    "economic": "Peripheral areas – long distances to regional centres. Population structure: decline, ageing. Comparatively low disposable household income.",
+    "landscape": "Low mountain regions 400-1000 m altitude with high relief energy. The agricultural landscape is characterised by hedgerows and field margins and a patchwork of grassland and arable fields. The continuation of grassland farming depends on the maintanance of cattle farms.",
+    "soil": "Soil types are highly variable: Podzolic brown soils with low base saturation, red sandstone, brown soils with high to medium base saturation, pseudogley, parabraun soils from loess with high base saturation, rendzina on calcareous sites (locally limited)."
+   }
+  },
+  "north-hessian-loess": {
+   "name_en": "North Hessian Loess Plain",
+   "name_de": "Nordhessische Lössebene",
+   "tagline_en": "Intensified organic farming",
+   "nuts3": [
+    "DE734",
+    "DE737"
+   ],
+   "region": "Hesse",
+   "narrative_challenges_en": {
+    "agriculture": "Profits have been below the long-run average in most recent years, so many farms have been living off their substance; full-time holdings are disappearing faster than part-time ones and succession is often unresolved. The collapse of dairy — 54% of dairy holdings and a quarter of the cows lost in ten years — strips value creation out of the region and removes the grazing that keeps grassland open. Organic expansion has hit a demand ceiling: producer prices for several organic products are too low, so the trend could reverse unless regional outlets such as the Kassel conurbation are opened up. Narrow cereal rotations raise pesticide use and depress humus and biodiversity, while farmland continues to be lost to road and logistics construction.",
+    "climate": "Rainfall that could once be taken for granted has become incalculable; the drought of 2018 marked the turning point, and both farming and forestry now face redesigning their cropping and stand systems around it. Low precipitation in the basins combined with rising evaporation leaves little buffer, and on the shallow soils outside the loess areas dry spells cut into yields quickly. Growing yield uncertainty is itself shifting farm strategy: agri-environment payments have become a more predictable source of income than the harvest.",
+    "economic": "As a former border region, the Werra-Meißner-Kreis carries long-standing structural weakness: its employment base has shrunk, the population has been declining since the 1970s, and ageing and out-migration are reinforced by the distance to larger centres. Skilled labour is scarce and farm succession frequently unclear. The food value chain is highly concentrated on the buyer side, so little processing value stays in the region; regional and organic marketing initiatives — farmers' evening markets, school catering, regional organic brands — are being built precisely to recapture it. The nearby Kassel conurbation is the obvious market for these products but is not yet fully tapped.",
+    "landscape": "The small-structured farmland with its wide species spectrum is one of the region's real assets, but it depends on continued grazing and extensive use that is not adequately rewarded economically; where it stops, open grassland and its semi-natural habitats are lost. Infrastructure steadily consumes farmland — motorway construction and a planned logistics site alone drove most of the roughly 560 ha of agricultural area lost in the Werra-Meißner-Kreis over ten years, and a planned high-voltage cable corridor would add years of disruption. On the arable land, narrow rotations reduce structural diversity, and the returning wolf adds uncertainty for grazing livestock keepers.",
+    "soil": "The loess soils have been cultivated for centuries and are already truncated by erosion; on undulating terrain heavy rain moves soil off the slopes, which is why erosion-control and buffer strips are a standing element of the agri-environment programme. Outside the loess basins yield potential is low, and the shallow soils store little water, so they are the first to suffer in dry years. Cereal-dominated rotations depress humus content, while the region's low livestock density means little farmyard manure is available to rebuild it."
+   },
+   "narrative_about_en": {
+    "agriculture": "Farming is small-structured and cereal-dominated: winter wheat, winter barley and winter rape form the backbone of the rotation, with cereals on around two thirds of the arable area, alongside fodder cropping, oilseeds and a widening range of niche crops — the Werra-Meißner-Kreis is Hesse's leading hemp-growing district. Organic farming is unusually strong and nearly doubled between 2009 and 2019, reaching 12% of farms and 14.4% of the agricultural area in the Werra-Meißner-Kreis, well above the national level; it is anchored by the University of Kassel's Faculty of Organic Agricultural Sciences in Witzenhausen — the first of its kind worldwide — the state domain Frankenhausen and the Ökolandbau-Modellregion Nordhessen. Livestock density is comparatively low and falling, with dairy in sharp retreat while suckler cows, sheep, horses and poultry gain ground. Roughly a third of the arable land and more than half of the grassland is under agri-environment contracts or organic management.",
+    "climate": "The basins lie in the rain shadow of the surrounding uplands and are markedly dry: 500–600 mm of annual precipitation in the Kassel basin and the loess Börde areas, against 800–900 mm on the heights of the Habichtswald, Kaufunger Wald and Meißner. The annual mean is close to 9.5 °C in the lowland basins and distinctly cooler at altitude, where the growing season starts later. Hesse's annual mean temperature rose from 8.2 °C in 1961–1990 to 9.3 °C in 1991–2020, and precipitation is spread fairly evenly through the year with a slight summer maximum.",
+    "economic": "Around 330,000 people live in the two districts — some 230,000 in Landkreis Kassel and 100,000 in the Werra-Meißner-Kreis — which surround, but do not include, the city of Kassel, North Hesse's only large city and its market and service centre. The Kassel area is driven by the mobility industry: the Volkswagen component plant at Baunatal is the largest employer in North Hesse with some 16,500 staff, alongside rail technology, logistics, environmental and energy technology and the University of Kassel. The Werra-Meißner-Kreis is more rural and industrially finer-grained, with automotive suppliers, tool and mould making, plastics and paper processing and refractories, plus health and wellness, logistics and organic agriculture. Tourism builds on half-timbered towns, the Reinhardswald and the Geo-Naturpark Frau-Holle-Land.",
+    "landscape": "A mosaic of fertile loess basins and wooded uplands. Open, large-field farmland fills the Kassel basin, the Hofgeismar depression, the Wolfhagen basin, the Werra valley and the Lichtenau plateau, framed by the Reinhardswald, the Habichtswald, the Kaufunger Wald, the Hoher Meißner (754 m) and the Ringgau and Stölzinger uplands. Forest covers close to 40% of Landkreis Kassel, and the Werra winds through the eastern part of the region. The Naturpark Habichtswald and the Geo-Naturpark Frau-Holle-Land — with more than 200 geotopes and counting as one of Germany's 30 biodiversity hotspots — together with historic half-timbered towns give the region a strongly layered cultural landscape.",
+    "soil": "Loess is the region's defining resource. In the basins — the Kassel basin, the Hofgeismar depression and the Werra valley — decalcified loess has weathered into Parabraunerden with high water and nutrient storage capacity and soil ratings around 70–80 of a possible 100, among the best arable soils in Hesse. Away from the loess cover the picture changes over short distances: brown soils on Bunter sandstone are sandy, acid and largely under forest, shallow rendzinas on Muschelkalk are dry, basalt-derived soils on the Habichtswald and Meißner are stony but nutrient-rich, and alluvial loams line the Werra and Fulda valleys."
+   }
+  },
+  "rheingau": {
+   "name_en": "Rheingau",
+   "name_de": "Rheingau",
+   "tagline_en": "Multifunctional and climate-resilient viticulture systems",
+   "nuts3": [
+    "DE71D",
+    "DEB11",
+    "DEB17",
+    "DEB1A",
+    "DEB1D",
+    "DEB3J"
+   ],
+   "region": "Hesse / Rhineland-Palatinate",
+   "narrative_challenges_en": {
+    "agriculture": "(German) wine is in a structural market crisis: bulk wine prices have fallen below production costs, domestic demand for alcoholic drinks keeps declining, and trade barriers make exports harder. Steep-slope viticulture is highly labour-intensive and qualified seasonal workers are scarce, so rising wages, energy costs and regulatory burden bite hardest exactly where the landscape value is greatest. Small, fragmented holdings limit mechanisation and make succession increasingly uncertain.",
+    "climate": "Warming leads to an earlier budburst and ripening, higher sugar and alcohol levels and falling acidity threaten the filigree style the region is known for. Earlier budburst also raises exposure to late frost, while more hot days bring sunburn on the grapes. The increase of precipitation extremes (Drought and heavy rain) is leading in one year to drought stress and in the other to high disease pressure by fungi.",
+    "economic": "Whole villages depend economically, socially and culturally on wine: if estates disappear, the result is not only scrubbed-over slopes but empty villages, closed wine taverns and a weakened tourism offer. Falling wine prices and rising costs squeeze margins, and businesses compete for skilled labour with the far larger Rhine-Main job market, which also drives up land and housing costs.",
+    "landscape": "Steep slopes and terraces can only be worked with high manual effort; where cultivation is abandoned, scrub encroachment erases both the terraced cultural landscape and the dry, warm habitats it carries. Heritage and scenic protection set narrow limits for new infrastructure, while land is simultaneously sought for renewable energy and settlement growth. Small, fragmented parcels make land consolidation difficult, and drought stress is increasingly visible in the forests.",
+    "soil": "Heavy rainfall causes soil erosion on the steep slopes, particularly where rows run downslope and the ground is kept bare. Warmer soils mineralise organic matter faster, so humus is lost just where it matters most for water retention and nutrient supply. Machinery traffic compacts the soil, and nutrient leaching into groundwater remains a concern in the permanent-crop areas."
+   },
+   "narrative_about_en": {
+    "agriculture": "The Rheingau region is defined by viticulture and is known for the white grape variety Riesling as well as Pinot noir among the red varieties. For the most part, it is small family-run businesses that cultivate the vineyards, alongside historic institutions such as Eberbach Abbey.",
+    "climate": "Sheltered from northerly winds by the Taunus ridge and favoured by the Rhine, which stores heat and reflects light onto the south-facing slopes. The Rheingau is one of the mildest parts of Germany with low precipitation.",
+    "economic": "The economy is dominated by small and medium-sized firms, including high-tech in information and communication technology, sensor and control engineering, medical, surface and environmental technology. Commuters, mainly towards Wiesbaden, Mainz and Frankfurt. Wine and tourism are the signature sectors, strong day-visitor flows, drawn by Riesling, Rhine romanticism and events such as the Rheingau Musik Festival.",
+    "landscape": "An east–west band between the Rhine and the Taunus, with south-facing slopes and river terraces carrying steep-slope and terraced vineyards below the wooded Rheingaugebirge. Forest cover is well above the Hessian average. The lower Rheingau from Rüdesheim to Lorchhausen belongs to the UNESCO World Heritage site 'Upper Middle Rhine Valley', with the Limes as a second World Heritage site in the district. The Rhein-Taunus Nature Park, the Wisper, Aar and Wörsbach valleys, monasteries such as Kloster Eberbach and historic wine villages complete a densely layered cultural landscape.",
+    "soil": "Soils change over very short distances. Deep, fertile loess and loess loam cover the gentler lower slopes and the plain near the Rhine, Taunus quartzite dominates the higher sites of the central and eastern Rheingau and the Lorch area, and phyllite and Hunsrück slate carry the vineyards of Rüdesheim, Assmannshausen, Kiedrich, Martinsthal and Rauenthal. The stony slope soils are shallow with low water storage capacity, while the loess soils of the plain are among the most productive arable soils in the region."
+   }
+  }
+ }
+}
