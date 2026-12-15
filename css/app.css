@@ -194,3 +194,10 @@ table.brief-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6p
 .leaflet-pane.leaflet-links-pane .lte2ll-connection:hover{stroke-opacity:.96;stroke-width:3.2px}
 .leaflet-pane.leaflet-links-pane .lte2ll-connection.is-selected{filter:drop-shadow(0 0 2px #e9b18a);stroke-opacity:1}
 @media (prefers-reduced-motion: reduce){.leaflet-pane.leaflet-links-pane .lte2ll-connection{transition:none}}
+
+/* v1.0.2 — application identity and quieter connection atlas */
+.rail-sub{font-family:var(--sans);font-size:11.5px;line-height:1.55;letter-spacing:0;text-transform:none;color:#b9d1df;padding:11px 18px 19px;}
+.rail-sub strong{color:#e1f3f5;font-weight:650;}
+.lte2ll-connection{transition:stroke-opacity .22s ease,stroke-width .22s ease;}
+.lte2ll-connection:hover{stroke-opacity:.94!important;stroke-width:3.2px!important;}
+@media (prefers-reduced-motion:reduce){.lte2ll-connection{transition:none;}}
