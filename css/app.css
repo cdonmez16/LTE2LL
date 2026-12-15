@@ -185,3 +185,12 @@ table.brief-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6p
   #app{display:block;height:auto}.main{height:auto}.view{overflow:visible}#view-brief{display:block!important}
   .doc{border:0;max-width:none;margin:0!important;padding:0}
 }
+
+/* v1.0.1: copyright attribution and restrained cartographic connections. */
+.site-copyright{border-top:1px solid #284057;margin-top:12px;padding-top:10px;font:600 11px/1.6 var(--sans);color:#e1ebf3}
+.site-copyright span{font-weight:400;color:#93a9bd;font-size:10px}.site-copyright a{color:#a7dce7}
+/* SVG curves retain their hover/tooltips/selection actions; non-selected links remain subdued. */
+.leaflet-pane.leaflet-links-pane .lte2ll-connection{stroke-linecap:round;stroke-linejoin:round;transition:stroke-opacity .22s ease,stroke-width .22s ease;cursor:pointer}
+.leaflet-pane.leaflet-links-pane .lte2ll-connection:hover{stroke-opacity:.96;stroke-width:3.2px}
+.leaflet-pane.leaflet-links-pane .lte2ll-connection.is-selected{filter:drop-shadow(0 0 2px #e9b18a);stroke-opacity:1}
+@media (prefers-reduced-motion: reduce){.leaflet-pane.leaflet-links-pane .lte2ll-connection{transition:none}}
