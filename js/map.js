@@ -4,9 +4,34 @@
   const A = window.A;
   const C = { lte: '#2f6690', lteLight: '#8fb3cf', ll: '#16897a', lh: '#6c5b9e', es: '#8a8f98', sel: '#d9822b', A: '#0d5c6b', B: '#2f9fb3', C: '#9cc9d3', land: '#e9e4d8', sea: '#cfdde6', border: '#a99f8c' };
   A.COLORS = C;
-  A.OVERVIEW_K = 2;
-  let map, baseLayer, gratLayer, lteLayer, llLayer, linkLayer, regionLayer, selLayer, labelLayer;
+  A.OVERVIEW_K = 1;
+  let map, baseLayer, gratLayer, lteLayer, llLayer, linkLayer, regionLayer, selLayer, labelLayer, curvedLinkRenderer;
   const lteMarkers = new Map(), llMarkers = new Map();
+
+  // Projected quadratic Bézier routes: smooth, deterministic and independent of browser zoom.
+  // Coordinates are converted to EPSG:3035 before offsetting the control point,
+  // so a route from a coastal LL does not acquire a misleading linear-degree bend.
+  function curvedRoute(ll, lte, key) {
+    const a = proj4('EPSG:4326', 'EPSG:3035', [ll.lon, ll.lat]);
+    const b = proj4('EPSG:4326', 'EPSG:3035', [lte.lon, lte.lat]);
+    const dx = b[0] - a[0], dy = b[1] - a[1], distance = Math.hypot(dx, dy);
+    if (!Number.isFinite(distance) || distance < 1) return [[ll.lat,ll.lon],[lte.lat,lte.lon]];
+    // Arc is 7–12% of projected distance; capped to keep trans-European paths calm.
+    const hash = [...String(key)].reduce((v,ch) => ((v * 31 + ch.charCodeAt(0)) >>> 0), 19);
+    const side = hash % 2 ? 1 : -1;
+    const bend = side * Math.min(115000, Math.max(14000, distance * .095));
+    const control = [(a[0]+b[0])/2 - dy/distance*bend, (a[1]+b[1])/2 + dx/distance*bend];
+    const pts = [];
+    for (let i=0;i<=26;i++) {
+      const t=i/26, u=1-t;
+      const px=u*u*a[0]+2*u*t*control[0]+t*t*b[0];
+      const py=u*u*a[1]+2*u*t*control[1]+t*t*b[1];
+      const lnglat = proj4('EPSG:3035', 'EPSG:4326', [px,py]);
+      pts.push([lnglat[1],lnglat[0]]);
+    }
+    return pts;
+  }
+
 
   const crs = new L.Proj.CRS('EPSG:3035',
     '+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs',
@@ -46,6 +71,7 @@
     map.getContainer().style.background = C.sea;
     map.createPane('regions'); map.getPane('regions').style.zIndex = 380;
     map.createPane('links'); map.getPane('links').style.zIndex = 420;
+    curvedLinkRenderer = L.svg({pane:'links',padding:0.35});
     map.createPane('ltes'); map.getPane('ltes').style.zIndex = 450;
     baseLayer = L.geoJSON(window.LTE2LL_BASEMAP, {
       style: f => ({ color: C.border, weight: 0.7, fillColor: f.properties.continent === 'Europe' ? C.land : '#e3ded2', fillOpacity: 1 }),
@@ -113,7 +139,7 @@
           <div class="lg-row"><i class="lg lg-llps"></i>self-registered (PREPSOIL)</div>
           <div class="lg-row"><b>Candidate connection</b></div>
           <div class="lg-row"><i class="lg lg-tA"></i>tier A <i class="lg lg-tB"></i>B <i class="lg lg-tC"></i>C</div>
-          <div class="lg-foot">Lines = thematic metadata overlap,<br>not proven transferability.</div></div>`;
+          <div class="lg-foot">Curved paths = candidate thematic links.<br>Not verified transferability or collaborations.</div></div>`;
         L.DomEvent.disableClickPropagation(d);
         d.querySelector('.lc-toggle').addEventListener('click', e => { const o = d.classList.toggle('collapsed'); e.currentTarget.setAttribute('aria-expanded', String(!o)); });
         return d;
@@ -208,7 +234,17 @@
     if (L_.links) links.forEach(l => {
       const ll = A.llById.get(l.ll), lte = A.lteById.get(l.lte);
       const isSel = S.link && S.link.ll === l.ll && S.link.lte === l.lte;
-      const line = L.polyline([[ll.lat, ll.lon], [lte.lat, lte.lon]], { pane: 'links', color: isSel ? C.sel : C[l.tier], weight: isSel ? 4 : l.tier === 'A' ? 2.4 : l.tier === 'B' ? 1.7 : 1.1, opacity: isSel ? 1 : (sel ? 0.85 : 0.5), dashArray: l.distReliable ? null : '4 4' });
+      const overview = !sel;
+      const route = curvedRoute(ll, lte, `${l.ll}|${l.lte}`);
+      const line = L.polyline(route, {
+        pane: 'links', renderer: curvedLinkRenderer, smoothFactor: 0,
+        color: isSel ? C.sel : C[l.tier],
+        weight: isSel ? 3.6 : overview ? 1.15 : l.tier === 'A' ? 2.1 : 1.55,
+        opacity: isSel ? 1 : overview ? 0.22 : 0.52,
+        className: 'lte2ll-connection' + (isSel ? ' is-selected' : ''),
+        // Uncertain site precision is still indicated without obscuring the curve.
+        dashArray: l.distReliable ? null : '5 5'
+      });
       line.bindTooltip(`<b>Tier ${l.tier}</b> candidate connection<br>${A.esc(ll.name)} ↔ ${A.esc(lte.name)}<br>Shared: ${l.shared.map(A.pLabel).join(', ')}${l.needDoc.length ? '<br>Documented needs: ' + l.needDoc.map(A.oLabel).join(', ') : ''}<br>${l.distReliable ? l.dist + ' km' : 'distance not interpretable'}`, { sticky: true, className: 'tt' });
       line.on('click', () => A.selectLink(l.ll, l.lte));
       linkLayer.addLayer(line);
