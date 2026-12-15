@@ -30,7 +30,7 @@
         <tr><th>Connections on map</th><td>${links.length}</td><td class="muted">best ${A.OVERVIEW_K} per LL, ${S.minTier === 'C' ? 'tiers A–C' : S.minTier === 'A' ? 'tier A' : 'tiers A–B'}</td></tr>
       </tbody></table>
       <div class="ins-sec"><h3>Living Labs in scope</h3><div class="list" id="llQuick">${lls.sort((a, b) => (b.source !== 'PREPSOIL map') - (a.source !== 'PREPSOIL map') || a.name.localeCompare(b.name)).map(r => `<button class="li" data-ll="${r.id}"><span class="sym sym-${A.llSymbol(r)}"></span><span class="li-main">${esc(r.name)}</span><span class="li-sub">${esc(r.country)}</span></button>`).join('')}</div></div>
-      <p class="small muted">Tip: the research assistant (04) can run these steps from a written question.</p>`;
+      <p class="small muted">Tip: the participatory research agent (04) can run these steps from a written question.</p>`;
   }
 
   function llPanel(ll) {

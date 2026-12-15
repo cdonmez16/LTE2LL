@@ -1,4 +1,4 @@
-/* LTE2LL v1.0 — local rule-based research assistant. No external AI service: keyword parsing + application functions. */
+/* LTE2LL v1.0 — local rule-based participatory research agent. No external AI service: keyword parsing + application functions. */
 (function () {
   'use strict';
   const A = window.A, esc = A.esc;
@@ -102,6 +102,6 @@
     document.getElementById('agentSuggest').addEventListener('click', e => { const b = e.target.closest('.sugg'); if (b) { A.ask(b.textContent); } });
     document.getElementById('agentForm').addEventListener('submit', e => { e.preventDefault(); const i = document.getElementById('agentInput'); if (i.value.trim()) { A.ask(i.value.trim()); i.value = ''; } });
     document.getElementById('agentLog').addEventListener('click', e => { const ob = e.target.closest('[data-agent-open]'); if (ob) { const v = ob.dataset.agentOpen; if (v === 'gaps') { A.go('intel'); setTimeout(() => { const g = document.getElementById('gapTable'); g && g.scrollIntoView({ behavior: 'smooth' }); }, 80); } else A.go(v); return; } const a = e.target.closest('a[data-link],a[data-lte]'); if (a) { e.preventDefault(); e.stopPropagation(); if (a.dataset.link) { const [x, y] = a.dataset.link.split('|'); A.go('explore'); A.select({ type: 'll', id: x }); A.selectLink(x, y); } else { A.go('explore'); A.select({ type: 'lte', id: a.dataset.lte }); } } });
-    log('Local rule-based assistant ready. It recognises countries, Living Labs, LTE sites, practice and outcome terms, and runs the corresponding application functions. Results stay within the metadata.', 'bot');
+    log('Local rule-based agent ready. It recognises countries, Living Labs, LTE sites, practice and outcome terms, and runs the corresponding application functions. Results stay within the metadata.', 'bot');
   };
 })();
