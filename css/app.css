@@ -226,3 +226,10 @@ table.brief-table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6p
 .rail-foot{margin-top:auto;padding:16px 18px 0;border-top:1px solid rgba(159,200,218,.17);color:#a7bacb}
 @media (max-width:780px){#app{grid-template-columns:1fr}.rail{max-height:310px;overflow-y:auto}.brand-map{height:42px}.brand-zone{padding-top:12px}.nav{padding:7px 12px}.rail-foot{display:none}}
 @media (prefers-reduced-motion:reduce){.nav{transition:none}}
+
+/* LTE2LL branding correction: remove the redundant heading above the logo. */
+.brand-kicker,
+.rail .brand-kicker,
+.brand-zone .brand-kicker {
+  display: none !important;
+}
