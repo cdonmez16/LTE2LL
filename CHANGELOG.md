@@ -14,3 +14,10 @@
 - Removed: unreferenced legacy JS files, duplicated inline functions, illustrative knowledge-flow figure, DOI-weighted relevance score.
 
 See docs/AUDIT_AND_CHANGES.md for the audit of v0.8.9 and coordinate/geometry decisions.
+
+
+## v1.0.1 — 15 December 2026
+- Added Cenk Dönmez copyright attribution in the application sidebar and retained MIT licence.
+- Replaced straight map connections with restrained quadratic curves in ETRS89-LAEA; selected links are highlighted, overview is less cluttered, and tooltips remain interactive.
+- Renamed Research Assistant to Participatory Research Agent, preserving its accurate local rule-based description.
+- Kept source datasets and transferability algorithms unchanged.
