@@ -1,0 +1,528 @@
+{
+ "version": "1.0",
+ "note": "Keyword rules used to derive metadata-based themes. Matching is case-insensitive on ASCII-folded text (ä->ae, ö->oe, ü->ue, ß->ss). A keyword prefixed with '=' must match a whole word; all other keywords match as substrings (needed for German compounds such as 'Dauerduengungsversuch'). Themes describe what a record's metadata mentions, not verified treatment effects.",
+ "practices": {
+  "FERT": {
+   "label": "Mineral fertilisation & nutrient management",
+   "short": "Fertilisation",
+   "kw": [
+    "fertili",
+    "duengung",
+    "dungung",
+    "nitrogen",
+    "stickstoff",
+    "phosph",
+    "kalium",
+    "potass",
+    "n-dueng",
+    "p-dueng",
+    "k-dueng",
+    "p2o5",
+    "naehrstoff",
+    "fertiliser",
+    "fertilizer",
+    "mineral n",
+    "balance fertil",
+    "fertilizantes",
+    "=npk",
+    "=pk"
+   ]
+  },
+  "ORGAM": {
+   "label": "Organic amendments (manure, slurry, compost, straw, residues)",
+   "short": "Organic amendments",
+   "kw": [
+    "manure",
+    "slurry",
+    "guelle",
+    "gulle",
+    "compost",
+    "kompost",
+    "straw",
+    "stroh",
+    "sludge",
+    "schlamm",
+    "digestate",
+    "gaerrest",
+    "stallmist",
+    "farmyard",
+    "organic waste",
+    "organische dueng",
+    "organische duengung",
+    "organic fertili",
+    "organic amendment",
+    "biochar",
+    "residue",
+    "soil improver",
+    "bioeconomy",
+    "nutrient recovery",
+    "recycled fertil",
+    "circular",
+    "organic matter input",
+    "green waste",
+    "food processing",
+    "side stream",
+    "amendment"
+   ]
+  },
+  "LIME": {
+   "label": "Liming & soil acidity",
+   "short": "Liming",
+   "kw": [
+    "=lime",
+    "=limed",
+    "liming",
+    "kalk",
+    "acidity",
+    "acidic",
+    "soil ph",
+    "=lime-"
+   ]
+  },
+  "TILL": {
+   "label": "Tillage & soil structure",
+   "short": "Tillage",
+   "kw": [
+    "tillage",
+    "bodenbearbeitung",
+    "no-till",
+    "notill",
+    "no till",
+    "direct drill",
+    "zero till",
+    "conservation agriculture",
+    "ploughing",
+    "plowing",
+    "strip-till",
+    "non-inversion",
+    "reduced till",
+    "minimum till",
+    "compaction",
+    "verdichtung",
+    "soil structure",
+    "conservation tillage",
+    "pflug"
+   ]
+  },
+  "ROT": {
+   "label": "Crop rotation & diversification",
+   "short": "Rotation & diversification",
+   "kw": [
+    "rotation",
+    "fruchtfolge",
+    "monoculture",
+    "monokultur",
+    "diversif",
+    "intercrop",
+    "mixed crop",
+    "strip crop",
+    "=ley",
+    "crop sequence",
+    "fruchtwechsel",
+    "polyculture",
+    "dreifeld",
+    "crop diversity",
+    "patchcrop",
+    "multifunctional"
+   ]
+  },
+  "COVER": {
+   "label": "Cover & catch crops, green manure",
+   "short": "Cover crops",
+   "kw": [
+    "cover crop",
+    "catch crop",
+    "zwischenfrucht",
+    "green manure",
+    "gruendung",
+    "undersown",
+    "untersaat",
+    "living mulch",
+    "cover crops",
+    "nitrogen-fixing",
+    "legume"
+   ]
+  },
+  "GRASS": {
+   "label": "Grassland & grazing management",
+   "short": "Grassland",
+   "kw": [
+    "grassland",
+    "gruenland",
+    "grunland",
+    "meadow",
+    "wiese",
+    "pasture",
+    "weide",
+    "grazing",
+    "cutting frequency",
+    "sward",
+    "silvopastor",
+    "livestock",
+    "dairy",
+    "shepherd",
+    "=alm",
+    "rangeland",
+    "savanna"
+   ]
+  },
+  "ORGSYS": {
+   "label": "Organic & low-input farming systems",
+   "short": "Organic systems",
+   "kw": [
+    "organic farming",
+    "oekolog",
+    "okolog",
+    "organic cropping",
+    "biodynamic",
+    "organic system",
+    "low input",
+    "low-input",
+    "agroecolog",
+    "regenerative",
+    "pesticide-free",
+    "organic conversion",
+    "=dok",
+    "farming system",
+    "anbausystem",
+    "organic and conventional",
+    "conventional and organic",
+    "organic management",
+    "certified organic",
+    "organic production",
+    "organic agriculture",
+    "organic olive",
+    "organic rainfed",
+    "organic citrus",
+    "regenerativ",
+    "oeko"
+   ]
+  },
+  "AGROF": {
+   "label": "Agroforestry & woody systems",
+   "short": "Agroforestry",
+   "kw": [
+    "agroforest",
+    "agroforst",
+    "alley crop",
+    "short rotation",
+    "=src",
+    "hedgerow",
+    "hedge",
+    "trees",
+    "silvo",
+    "miscanthus",
+    "woody"
+   ]
+  },
+  "WATER": {
+   "label": "Irrigation, drainage & water retention",
+   "short": "Water management",
+   "kw": [
+    "irrigat",
+    "beregnung",
+    "bewaesserung",
+    "drainage",
+    "water retention",
+    "water use",
+    "drought",
+    "trockenheit",
+    "rainfed",
+    "water management",
+    "regenerative hydrology",
+    "water-holding",
+    "salinat",
+    "salinity",
+    "water scarcity"
+   ]
+  },
+  "PERM": {
+   "label": "Permanent crops (vineyards, orchards, olives)",
+   "short": "Permanent crops",
+   "kw": [
+    "vineyard",
+    "viticult",
+    "weinbau",
+    "=wein",
+    "orchard",
+    "obstbau",
+    "olive",
+    "olivar",
+    "citrus",
+    "almond",
+    "fruit tree",
+    "apple",
+    "avocado",
+    "berries",
+    "grove"
+   ]
+  },
+  "PEAT": {
+   "label": "Peatland & wetland soils",
+   "short": "Peatland",
+   "kw": [
+    "=peat",
+    "peatland",
+    "peat soil",
+    "moor",
+    "=fen",
+    "fenland",
+    "wetland",
+    "rewetting",
+    "paludicult",
+    "organic soil",
+    "wet meadow"
+   ]
+  },
+  "EROS": {
+   "label": "Erosion control & soil conservation",
+   "short": "Erosion control",
+   "kw": [
+    "erosion",
+    "soil loss",
+    "runoff",
+    "desertif",
+    "terrac",
+    "slope"
+   ]
+  },
+  "REMED": {
+   "label": "Contamination, remediation & land reclamation",
+   "short": "Remediation",
+   "kw": [
+    "heavy metal",
+    "metal salt",
+    "contaminat",
+    "=mining",
+    "mining district",
+    "reclamation",
+    "recultivat",
+    "remediat",
+    "sewage",
+    "trace element",
+    "microplastic",
+    "un-sealing",
+    "renaturation",
+    "artificialis",
+    "pollutant",
+    "soil pollution",
+    "polluted soil"
+   ]
+  },
+  "PROT": {
+   "label": "Crop protection & pesticide reduction",
+   "short": "Crop protection",
+   "kw": [
+    "pflanzenschutz",
+    "pesticide",
+    "herbicide",
+    "weed control",
+    "crop protection",
+    "integrated pest",
+    "chemische"
+   ]
+  }
+ },
+ "outcomes": {
+  "YIELD": {
+   "label": "Yield & productivity",
+   "kw": [
+    "yield",
+    "ertrag",
+    "productivity",
+    "crop production",
+    "harvest"
+   ],
+   "short": "Yield"
+  },
+  "SOC": {
+   "label": "Soil organic carbon / SOM",
+   "kw": [
+    "=soc",
+    "soil organic carbon",
+    "organic carbon",
+    "=som",
+    "soil organic matter",
+    "humus",
+    "carbon",
+    "c-org",
+    "=corg",
+    "=toc",
+    "sequestration",
+    "carbon farming"
+   ],
+   "short": "SOC / SOM"
+  },
+  "NUTR": {
+   "label": "Soil nutrients (N, P, K, Mg)",
+   "kw": [
+    "nitrogen",
+    "=n",
+    "=tn",
+    "=nmin",
+    "phosph",
+    "=p",
+    "potass",
+    "=k",
+    "=mg",
+    "nutrient",
+    "mineralized nitrogen",
+    "available p",
+    "=nh4",
+    "=no3"
+   ],
+   "short": "Nutrients"
+  },
+  "PH": {
+   "label": "Soil pH, CEC & acidity",
+   "kw": [
+    "=ph",
+    "=cec",
+    "acidity",
+    "base saturation",
+    "carbonate"
+   ],
+   "short": "pH / CEC"
+  },
+  "BIO": {
+   "label": "Soil biology & biodiversity",
+   "kw": [
+    "microb",
+    "earthworm",
+    "mycorrh",
+    "fauna",
+    "biodivers",
+    "enzyme",
+    "nematod",
+    "biological",
+    "microorganism",
+    "soil life",
+    "biota"
+   ],
+   "short": "Soil biology"
+  },
+  "PHYS": {
+   "label": "Soil physics, structure & water",
+   "kw": [
+    "bulk density",
+    "aggregate",
+    "compaction",
+    "infiltration",
+    "porosity",
+    "water content",
+    "soil water",
+    "texture",
+    "soil structure",
+    "=structure",
+    "penetration",
+    "water retention",
+    "water-holding",
+    "water holding"
+   ],
+   "short": "Soil physics & water"
+  },
+  "LOSS": {
+   "label": "Nutrient losses, leaching & GHG emissions",
+   "kw": [
+    "leach",
+    "=n2o",
+    "greenhouse",
+    "=ghg",
+    "emission",
+    "=co2",
+    "methane",
+    "nitrate",
+    "runoff",
+    "nutrient loss",
+    "=losses",
+    "emissions"
+   ],
+   "short": "Losses & GHG"
+  },
+  "CONT": {
+   "label": "Contaminants & trace elements",
+   "kw": [
+    "heavy metal",
+    "trace element",
+    "cadmium",
+    "=cd",
+    "contamin",
+    "pollutant",
+    "microplastic",
+    "=pb",
+    "=zn"
+   ],
+   "short": "Contaminants"
+  },
+  "QUAL": {
+   "label": "Crop quality",
+   "kw": [
+    "crop quality",
+    "grain quality",
+    "baking quality",
+    "=protein",
+    "quality parameters",
+    "sugar content"
+   ],
+   "short": "Crop quality"
+  }
+ },
+ "ll_needs_extra": {
+  "SOC": [
+   "carbon",
+   "soil organic",
+   "humus",
+   "sequestration",
+   "organic matter"
+  ],
+  "BIO": [
+   "biodiversity",
+   "soil life",
+   "biological",
+   "microbial",
+   "earthworm",
+   "fauna",
+   "soil biodiversity"
+  ],
+  "PHYS": [
+   "compaction",
+   "structure",
+   "water retention",
+   "infiltration",
+   "drainage",
+   "water-holding"
+  ],
+  "LOSS": [
+   "groundwater pollution",
+   "nitrate",
+   "eutrophication",
+   "leaching",
+   "emission",
+   "greenhouse",
+   "pollution"
+  ],
+  "YIELD": [
+   "productivity",
+   "yield",
+   "resilience",
+   "crop production"
+  ],
+  "CONT": [
+   "contamination",
+   "heavy metal",
+   "pollutant",
+   "microplastic"
+  ],
+  "NUTR": [
+   "nutrient",
+   "fertility",
+   "nitrogen",
+   "phosphorus"
+  ],
+  "PH": [
+   "acidity",
+   "acidic",
+   "=ph"
+  ]
+ }
+}
