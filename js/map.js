@@ -5,6 +5,7 @@
   const C = { lte: '#2f6690', lteLight: '#8fb3cf', ll: '#16897a', lh: '#6c5b9e', es: '#8a8f98', sel: '#d9822b', A: '#0d5c6b', B: '#2f9fb3', C: '#9cc9d3', land: '#e9e4d8', sea: '#cfdde6', border: '#a99f8c' };
   A.COLORS = C;
   A.OVERVIEW_K = 1;
+  A.OVERVIEW_MAX = 18; // capped European overview; selecting a site reveals its own candidate pathways
   let map, baseLayer, gratLayer, lteLayer, llLayer, linkLayer, regionLayer, selLayer, labelLayer, curvedLinkRenderer;
   const lteMarkers = new Map(), llMarkers = new Map();
 
@@ -178,7 +179,26 @@
     const s = A.S.selected;
     if (s && s.type === 'll') return A.linksForLL(A.llById.get(s.id)).slice(0, 15);
     if (s && s.type === 'lte') return A.linksForLTE(A.lteById.get(s.id)).slice(0, 15);
-    return A.overviewLinks(A.OVERVIEW_K);
+    // Distribute the overview sample across LL countries rather than drawing every link.
+    // The full inventory remains available through selection and the analysis views.
+    const candidates = A.overviewLinks(A.OVERVIEW_K);
+    const groups = new Map();
+    for (const link of candidates) {
+      const ll = A.llById.get(link.ll);
+      if (!ll) continue;
+      const key = ll.countryKey || ll.country;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(link);
+    }
+    const out = []; const keys = [...groups.keys()].sort();
+    while (out.length < A.OVERVIEW_MAX && keys.some(k => groups.get(k).length)) {
+      for (const key of keys) {
+        const next = groups.get(key).shift();
+        if (next) out.push(next);
+        if (out.length >= A.OVERVIEW_MAX) break;
+      }
+    }
+    return out;
   };
 
   function cellMatch(r) {
@@ -239,8 +259,8 @@
       const line = L.polyline(route, {
         pane: 'links', renderer: curvedLinkRenderer, smoothFactor: 0,
         color: isSel ? C.sel : C[l.tier],
-        weight: isSel ? 3.6 : overview ? 1.15 : l.tier === 'A' ? 2.1 : 1.55,
-        opacity: isSel ? 1 : overview ? 0.22 : 0.52,
+        weight: isSel ? 3.7 : overview ? 1.05 : l.tier === 'A' ? 1.85 : 1.35,
+        opacity: isSel ? 1 : overview ? 0.28 : 0.38,
         className: 'lte2ll-connection' + (isSel ? ' is-selected' : ''),
         // Uncertain site precision is still indicated without obscuring the curve.
         dashArray: l.distReliable ? null : '5 5'
@@ -250,7 +270,7 @@
       linkLayer.addLayer(line);
     });
     gratLayer.setStyle({ opacity: L_.graticule ? 0.45 : 0 });
-    const linkTxt = L_.links ? ` · ${links.length} candidate connection${links.length === 1 ? '' : 's'} shown` : '';
+    const linkTxt = L_.links ? ` · ${links.length} ${!sel ? 'sample ' : ''}candidate connection${links.length === 1 ? '' : 's'} shown${!sel ? ' (select a site for its own pathways)' : ''}` : '';
     document.getElementById('mapCounts').textContent = `${nLte} LTEs · ${nLL} LL/LH points${linkTxt}`;
     A.mapStats = { nLte, nLL, nLinks: links.length };
   }
