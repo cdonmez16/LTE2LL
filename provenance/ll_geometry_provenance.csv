@@ -1,0 +1,188 @@
+ll_id,name,original_lat,original_lon,final_lat,final_lon,geometry_class,geometry_source,source_url,note
+LILAS-01,IBERSOILL / Iberian Living Soils,40.6,-6.53,40.6,-6.53,network_reference,point reference,https://www.eitfood.eu/news/lilas4soils-living-labs-pioneering-carbon-farming-across-europe-and-beyond,"Official page lists countries and leads (ITACyL, Food4Sustainability) but no site locations; point is a documented event location, not a field."
+LILAS-02,Southern France Living Lab,43.6,1.44,43.6,1.44,network_reference,point reference,https://www.lilas4soils.eu/sofrall/en/home,Region documented only as southern France; point marks coordination reference.
+LILAS-03,SHARE Innovation Lab,45.05,9.69,45.05,9.69,network_reference,point reference,https://www.lilas4soils.eu/share/en/home,Sites not published; coordination reference.
+LILAS-04,Greece Living Lab,38.9,22.43,38.9,22.43,network_reference,point reference,https://lilas4soils.eu/grecfl/home,Sites not published; regional reference in partner region.
+GOV-01,Aegean Living Lab,39.12,26.55,39.17438,26.00183,documented_region,"Natural Earth 1:10m admin-1 (Voreio Aigaio), island part",https://gov4all.eu/lliving-lab-aegean/,Island documented on official page; polygon = island outline.
+GOV-02,AlVelAl Living Lab,37.75,-2.1,37.75,-2.1,documented_region,Natural Earth 1:10m admin-1,https://gov4all.eu/living-labs/,Provinces documented; polygon overstates the LL area (steppe highlands only).
+GOV-03,Menorca Living Soil,39.95,4.09,39.9463,4.04887,documented_region,"Natural Earth 1:10m admin-1 (Baleares), island part",https://gov4all.eu/living-labs/,Island documented; polygon = island outline.
+GOV-04,Solvi'Terra Living Lab,44.72,5.2,44.72,5.2,documented_region,Natural Earth 1:10m admin-1,https://gov4all.eu/living-labs/,Valley documented; department polygon is the containing unit.
+GOV-05,Thyrea Living Lab,37.4,22.72,37.4,22.72,regional_reference,point reference,https://gov4all.eu/lliving-lab-thyrea/,Municipality documented; point = municipal seat.
+SOILCR-01,SOILCRATES Landes Living Lab,43.89,-0.5,43.99515,-0.63971,documented_region,Natural Earth 1:10m admin-1,https://soilcrates.eu/living-lab/,Department documented; representative point inside polygon.
+SOILCR-02,SOILCRATES Granada Living Lab,37.18,-3.6,37.1868,-3.60443,documented_region,Natural Earth 1:10m admin-1,https://soilcrates.eu/living-lab/,Province documented; point from PREPSOIL registration (record 61618).
+SOILCR-03,SOILCRATES Ireland Mid-West Living Lab,52.66,-8.62,52.68799,-8.18559,documented_region,Natural Earth 1:10m admin-1,https://soilcrates.eu/living-lab/,Counties documented on official page.
+SOILCR-04,SOILCRATES Netherlands Living Lab,53.22,6.56,53.04839,6.22253,documented_region,Natural Earth 1:10m admin-1,https://soilcrates.eu/living-lab/the-netherlands/,Official page states 'the North of the Netherlands'; three-province polygon is an interpretation.
+IAT-DE-01,IAT Living Lab East Brandenburg,52.534,14.38,52.63859,14.17711,official_region,iat-dml/living-lab-explorer ll_boundaries.geojson,https://iat-dml.github.io/living-lab-explorer/,v0.8.9 town reference replaced by official LL polygon (DE409).
+IAT-DE-02,IAT Living Lab Havelland,52.676,12.712,52.6251,12.68593,official_region,iat-dml/living-lab-explorer ll_boundaries.geojson,https://iat-dml.github.io/living-lab-explorer/,v0.8.9 town reference replaced by official LL polygon (DE408).
+IAT-DE-03,IAT Living Lab North Hessian Loess Plain,51.31,9.485,51.32423,9.24283,official_region,iat-dml/living-lab-explorer ll_boundaries.geojson,https://iat-dml.github.io/living-lab-explorer/,"v0.8.9 town reference replaced by official LL polygon (DE734, DE737)."
+IAT-DE-04,IAT Living Lab Hessian Low Mountain Range,50.752,9.271,50.61328,9.25318,official_region,iat-dml/living-lab-explorer ll_boundaries.geojson,https://iat-dml.github.io/living-lab-explorer/,"v0.8.9 town reference replaced by official LL polygon (DE722, DE723, DE725)."
+IAT-DE-05,IAT Living Lab Rheingau,49.986,7.969,50.1143,7.72207,official_region,iat-dml/living-lab-explorer ll_boundaries.geojson,https://iat-dml.github.io/living-lab-explorer/,"v0.8.9 town reference replaced by official LL polygon (DE71D, DEB11, DEB17, DEB1A, DEB1D, DEB3J)."
+ZALF-DE-01,patchCROP Landscape Laboratory (Tempelberg),52.44774,14.14405,52.44774,14.14405,verified_site,point reference,https://comm.zalf.de/sites/patchcrop/SitePages/Das-Experiment.aspx,Field location from the official patchCROP experiment description.
+ZALF-DE-02,AgroscapeLab Quillow (ASLQ),53.315,13.858,53.315,13.858,regional_reference,point reference,https://comm.zalf.de/sites/aslq/SitePages/The%20Quillow%20Catchment.aspx,Catchment documented; point is a catchment reference.
+PS-61652,GREENNOMED living lab,37.6278,-0.95106,37.6278,-0.95106,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61653,SUS-SOIL GALICIAN (USC) LL,43.0071,-7.55727,43.0071,-7.55727,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61654,Microplastic field Experiment,51.9877,5.66077,51.9877,5.66077,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61655,Cartagena – La Unión Mining District (Use case SOILPROM),37.6065,-0.9809,37.6065,-0.9809,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61656,Nutricycle Vlaanderen,51.0343,3.72071,51.0343,3.72071,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61657,Living Lab DeliSoil Germany,49.2415,9.64124,49.2415,9.64124,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61658,Agro Energie Hohenlohe GmbH & Co. KG,49.2414,9.64124,49.2414,9.64124,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61659,Catalan Living Lab (DeliSoil Project),41.9346,2.26502,41.9346,2.26502,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61660,BETA Tech Center (UVIC-UCC) - Lighthouse,41.93,2.25444,41.93,2.25444,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61661,Living Lab Satakunta region,61.1301,22.1309,61.1301,22.1309,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61662,Biopaja Lighthouse,60.8111,23.4755,60.8111,23.4755,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61639,Società Agricola Terzeria s.r.l.,39.8181,16.3911,39.8181,16.3911,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61640,Earthworm Foundation,50.6361,3.08376,50.6361,3.08376,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61641,Ferme H,49.7262,2.46934,49.7262,2.46934,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61642,AGRI-SOL-GIRONA,42.0543,3.06192,42.0543,3.06192,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61643,IRTA Mas Badia,42.0542,3.06187,42.0542,3.06187,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61644,IRTA EVAM,41.9759,2.99776,41.9759,2.99776,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61633,Ciclos Quotidiano com Sentido,39.3867,-31.1673,39.3867,-31.1673,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61634,Serviço Desenvolvimento Agrário das Flores,39.3865,-31.1673,39.3865,-31.1673,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61619,Fattoria del Dono,44.4546,11.4215,44.4546,11.4215,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61620,University of Ibadan Oyo state Nigeria,7.49923,3.90711,7.49923,3.90711,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61621,International Institute for Tropical Agriculture,7.49904,3.90711,7.49904,3.90711,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61622,Raíces del Olivar,37.5687,-4.00869,37.5687,-4.00869,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61623,Kapusils sand and gravel mining site recultivation,57.401,25.9002,57.401,25.9002,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61624,Latvian State Forest Research Institute Silava,56.87,24.3512,56.87,24.3512,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61625,Mežole (Mezole),57.4089,26.1112,57.4089,26.1112,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61626,Agrofîle,48.4334,2.52373,48.4334,2.52373,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61627,Mont Gardées,48.9459,2.68836,48.9459,2.68836,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61628,HumusKlimaNetz,52.5221,13.3821,52.5221,13.3821,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61629,HumusKlimaNetz project office,52.522,13.3821,52.522,13.3821,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61630,Fondazione Edmund Mach,46.1931,11.1355,46.1931,11.1355,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61631,"SSLMB ""Terra""",48.7459,26.7774,48.7459,26.7774,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61632,Experimentation site (Morocco),34.6821,-1.90009,34.6821,-1.90009,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61609,Rafingser Streuobst und Naturschutzprojekt,48.776,15.2979,48.776,15.2979,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61610,Köhbrunnwiese,48.776,15.2979,48.776,15.2979,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61611,GRAND FARM,48.3622,15.7347,48.3622,15.7347,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61612,Organic Invest LLC,50.4636,30.6205,50.4636,30.6205,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61613,Agroliving lab (AGROLAB) Aranjuez,40.0419,-3.54287,40.0419,-3.54287,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61614,"Fliwer Living Lab – Mas de les Garceres (Regencós, Girona)",41.9533,3.1683,41.9533,3.1683,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61615,"Mas de les Garceres – Fliwer Lighthouse (Regencós, Girona)",41.9522,3.16974,41.9522,3.16974,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61616,Horta Harmonia,40.8273,-8.56445,40.8273,-8.56445,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61617,ARDS Livada long-term experiments,47.737,22.7002,47.737,22.7002,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61398,Dzukija,54.0,24.0,54.0,24.0,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,coarse coordinate (0 decimals)
+PS-61397,Forêt de Boçages,44.75,-0.75,44.75,-0.75,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61396,North Karelia Living Lab on Forest Resilience and Forest Soils,63.5,30.0,63.5,30.0,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,coarse coordinate (0 decimals)
+PS-61395,Xeromero,38.7,21.2833,38.7,21.2833,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,coarse coordinate (1 decimal)
+PS-61394,Alluvial forests of central Serbia,44.45,20.25,44.45,20.25,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61393,Select Seeds Lighthouse,43.8035,26.4565,43.8035,26.4565,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61392,Agriventures living Lab,43.796,26.5,43.796,26.5,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,coarse coordinate (1 decimal)
+PS-61391,Hammersly Økojord,55.162,14.704,55.162,14.704,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61390,HuMUS Project: Pilot Case Northrhine-Westphalia,51.038,6.87956,51.038,6.87956,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61204,CO2-Solutions Living Lab,40.75,23.0667,40.75,23.0667,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61203,Rovalterra: observatoire de la santé des sols,44.9944,4.98202,44.9944,4.98202,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61202,Stichting Save Soil Foundation,51.9227,4.47147,51.9227,4.47147,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-61201,Fertilia,44.9835,9.68272,44.9835,9.68272,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2289,"Forest Ecosystem Research Platform at Dooary Forest, Co. Laois",52.938,-7.29748,52.938,-7.29748,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2287,Smart and sustainable city LL: Rosa Lab,48.8255,2.3628,48.8255,2.3628,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2284,Urbanising in Place - Brussels Case (Gardening Contested Land),51.0469,3.7245,51.0469,3.7245,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2285,Urbanising in Place - London Case (Farming the Urban Fringe),52.3811,-1.40839,52.3811,-1.40839,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2286,Waste4Soil Polish Replicative Living Lab,51.4165,21.9691,51.4165,21.9691,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2281,Red de Semillas de Euskadi,42.8374,-2.6937,42.8374,-2.6937,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2282,Soil Rescue Innlandet,60.7945,11.068,60.7945,11.068,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2283,The Norwegian Centre of CircularEconomy Living Lab,59.7833,10.2582,59.7833,10.2582,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2279,NOcsPS – Landwirtschaft 4.0 (Agriculture 4.0),48.7111,9.21049,48.7111,9.21049,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2280,DaLeA - Permanent living mulch in arable farming,50.4817,7.93528,50.4817,7.93528,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2271,Living Lab “modelli innovativi e sostenibili di gestione del suolo”,45.4893,9.20443,45.4893,9.20443,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2272,Alfalfa Energia srl società agricola,45.074,9.20214,45.074,9.20214,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2273,Azienda Agricola Rossi Giuseppe Giorgio,45.1423,10.1067,45.1423,10.1067,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2274,MONTICELLA S.S. DI DELLA BONA SOCIETA AGRICOLA,45.2414,10.3069,45.2414,10.3069,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2275,Fusi Giovanni,45.4645,10.4414,45.4645,10.4414,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2276,CERZOO,45.0054,9.70273,45.0054,9.70273,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2277,Living Lab Agro-ecology and Organic Agriculture (LLAEBIO),50.9945,3.74528,50.9945,3.74528,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2278,MALL Marineterrein Living Lab,52.3718,4.91688,52.3718,4.91688,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2270,Inagro vzw,50.9465,3.12591,50.9465,3.12591,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2269,"Forest Ecosystem Research Platform, Dooary Forest, Co. Laois",53.0313,-7.29748,53.0313,-7.29748,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2268,AlVelAl Association,37.5435,-2.4172,37.5435,-2.4172,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2266,Eberswalde University for Sustainable Development,52.8216,13.0856,52.8216,13.0856,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2267,Agri-environmental Living Lab,40.9619,-5.66388,40.9619,-5.66388,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2265,Farm Carbon EIP in Tumbeagh Bog,53.3137,-7.76569,53.3137,-7.76569,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2249,Vertical Green Systems,46.0569,14.5058,46.0569,14.5058,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2250,Villarasca Neorurale,45.3089,9.30333,45.3089,9.30333,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2251,Vilnius Urban,54.7244,25.3083,54.7244,25.3083,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2252,VivAgriLab - Relier ville et vivant dans le sud-ouest francilien,48.7403,2.2251,48.7403,2.2251,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2253,Pulki Experimental Station,51.4232,22.0966,51.4232,22.0966,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2254,Bodenallianz Pfaffenhofen,48.5303,11.5048,48.5303,11.5048,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2255,FiBL on-farm research network Living Lab,47.5071,8.0217,47.5071,8.0217,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2256,DOK Long Term Field Trial,47.5013,7.5565,47.5013,7.5565,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2257,Universidad de Córdoba,37.8916,-4.7841,37.8916,-4.7841,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2258,EcoRegió,41.3894,2.1456,41.3894,2.1456,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2259,Vertical Green 2.0,52.5163,13.3276,52.5163,13.3276,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2260,Climate-energy-water,52.5163,13.3276,52.5163,13.3276,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2261,La Hampa: Finca experimental (IRNAS-CSIC),37.2883,-6.0507,37.2883,-6.0507,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2262,Terroir Urbain project,48.8968,2.37296,48.8968,2.37296,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2263,Soil Living Lab Romania,44.4298,26.1595,44.4298,26.1595,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2264,Farm Carbon EIP in Gortavally bog,40.5745,-8.06632,40.5745,-8.06632,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,"point falls in Portugal (Natural Earth), registration says Ireland"
+PS-2238,RegenRegion: Rejuvinating Soils and Societies,59.9402,10.7772,59.9402,10.7772,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2239,Rogaland Soil Health Living Lab,59.9289,10.7606,59.9289,10.7606,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2240,Santa Chiara Agrifood FabLab,43.3209,11.331,43.3209,11.331,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2241,Sociedad Española de Agricultura Ecológica y Agroecologia (SEAE),39.4001,-0.395833,39.4001,-0.395833,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2242,NIBIO - Apelsvoll,60.8146,11.0649,60.8146,11.0649,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2243,Sward Improver: Nitrogen-free soil treatments for grassland productivity,50.8856,-0.2715,50.8856,-0.2715,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2244,The Chamber of Agriculture of Pays de la Loire region,47.4728,-0.5556,47.4728,-0.5556,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2245,Reklima Pilote,59.7494,10.243,59.7494,10.243,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2246,TRIGO-LAB Innova,37.8882,-4.77938,37.8882,-4.77938,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2247,Lands of Neerpe,50.8253,4.26771,50.8253,4.26771,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2248,Fringe Farming,51.4999,-0.0929177,51.4999,-0.0929177,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2223,Leftover green spaces,52.3732,4.91869,52.3732,4.91869,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2225,Mendebaldea,42.8591,-2.68333,42.8591,-2.68333,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2226,Mulching vegetables,50.574,8.67529,50.574,8.67529,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2227,Multi-scale boreal ecosystems research at the Krycklan Catchment lighthouse,64.2139,19.8431,64.2139,19.8431,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2228,NaturClima,42.8125,-1.64893,42.8125,-1.64893,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2229,Agricultural Experiment Station of Hohenheim University,48.7138,9.21646,48.7138,9.21646,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,registered latitude 487.138 corrected to 48.7138 (decimal-point error; Hohenheim)
+PS-2231,Odling i Balans (Farming in Balance),59.6352,17.0765,59.6352,17.0765,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2232,ÖMKi On-farm Living Lab,47.5561,19.0536,47.5561,19.0536,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2233,Pangaio Living Soil,40.871,24.0996,40.871,24.0996,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2234,patchCROP,52.4165,14.0972,52.4165,14.0972,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2235,Gut Westerwald,50.4467,7.90421,50.4467,7.90421,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2237,Regeneration Academy,37.7638,-1.5023,37.7638,-1.5023,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2212,Livia vocational school education farm,60.4195,22.5086,60.4195,22.5086,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2213,Fondazione Riccagioia 5.0,44.9821,9.09172,44.9821,9.09172,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2214,Proefplatform Agro-ecologie,51.0778,3.51586,51.0778,3.51586,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2215,Living lab Biochar for Soil Health Improvement,55.7047,13.191,55.7047,13.191,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2217,Living Lab Schouwen-Duiveland,51.65,3.91667,51.65,3.91667,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2219,Living Soils - Institute of Organic Agriculture Luxembourg (IBLA),49.8545,6.21822,49.8545,6.21822,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2220,Lorraine Smart Cities Living Lab (LSCLL),48.6936,6.18341,48.6936,6.18341,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2222,SPORE organic waste contamination prevention,52.3732,4.91869,52.3732,4.91869,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2197,Fundatia ADEPT Transilvania,46.1625,24.9634,46.1625,24.9634,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2198,Global Change Experimental Facility,51.38,11.8442,51.38,11.8442,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2199,Gravel and sand minig recultivation area,56.6547,25.8231,56.6547,25.8231,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2200,Green Circle Cheese and Soil Subsidence (Groene Cirkel Kaas en Bodemdaling),51.8725,4.7794,51.8725,4.7794,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2201,Grønt kompetansesenter Mære-Skjetlein,63.3453,10.3185,63.3453,10.3185,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2203,Il Lago nella Valle,43.607,13.2138,43.607,13.2138,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2204,Improvement of soil fertility and sustainability in stockless organic farms,48.7407,9.31093,48.7407,9.31093,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2205,Future Farm Hub,50.9465,3.12591,50.9465,3.12591,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2206,Agrotopia,50.947,3.09922,50.947,3.09922,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2207,Living Lab of Circularity,50.9465,3.12591,50.9465,3.12591,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2208,Kennis Transfer Centrum Zegveld,52.1549,4.82049,52.1549,4.82049,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2209,La Scoscesa,43.4598,11.443,43.4598,11.443,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2210,Larragorri,42.8466,-2.67448,42.8466,-2.67448,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2211,LH3 - Atlantic Industrial Soil. Touro Mine,42.8751,-8.24993,42.8751,-8.24993,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2177,Agrilink – improving the advisory service by bringing the innovation closer to farmers,42.6954,-1.67607,42.6954,-1.67607,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2178,Agro-ecosystems in Andalusia region,37.3557,-5.92913,37.3557,-5.92913,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2179,Agroliving lab-Aranjuez,40.033,-3.6025,40.033,-3.6025,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2180,AgroScapeLab Quillow (ASLQ),53.3208,13.8636,53.3208,13.8636,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2181,ALL Organic Living Lab,51.4165,21.9691,51.4165,21.9691,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2182,Experimental Farm,37.2115,-2.97805,37.2115,-2.97805,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2183,Aqua Da Vida Living Lab,51.4165,21.9691,51.4165,21.9691,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2184,Micro-plot research facility,51.423,21.9724,51.423,21.9724,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2185,Small retention ponds vs landscape retention,51.423,21.9724,51.423,21.9724,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2186,Optimized Irrigation for better retention and yield,51.423,21.9724,51.423,21.9724,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2187,Austrian Agency for Health and Food Safety - Department for Soil Health and Plant Nutrition,48.2419,16.5079,48.2419,16.5079,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2188,Fuchsenbigl,48.2431,16.433,48.2431,16.433,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2189,Boreal Urban Soil,54.7221,25.3378,54.7221,25.3378,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2190,Citizen Science Environmental Lab,50.7753,7.18993,50.7753,7.18993,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2191,Cooperativa Sociale Terra Felix,40.9905,14.1322,40.9905,14.1322,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2192,CROPS4LIFE,42.8592,-2.68179,42.8592,-2.68179,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2193,Discovery Center On-Farm and Research Living Lab,47.5953,19.3716,47.5953,19.3716,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2194,El Baldío,39.7577,-6.4177,39.7577,-6.4177,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2195,"Forest Ecosystem Research Platform at Dooary Forest, Co. Laois ES",52.938,-7.29748,52.938,-7.29748,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2168,ACKERBAUM - The Agroforestry Research and Model Project,52.8216,13.0856,52.8216,13.0856,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2169,Muñovela Experimental Farm (IRNASA-CSIC),41.0997,-4.69634,41.0997,-4.69634,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2170,Agri-Forester,44.4965,11.3281,44.4965,11.3281,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2171,Agricolavinica,41.561,14.6677,41.561,14.6677,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2172,AgriFood Network (AKIS): Living Lab sobre gestión sostenible del Suelo de la provincia de Teruel,40.3457,-1.10643,40.3457,-1.10643,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2173,Agrilink - Rebuilding a local food community starting from sustainable farming and collective actions,46.1383,13.0651,46.1383,13.0651,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2174,Agrilink – Small farmers receive better fiscal information in a confusing informational landscape,43.9037,25.9739,43.9037,25.9739,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
+PS-2175,Agrilink - Crop rotation between farms,63.4305,10.3951,63.4305,10.3951,registered_point,PREPSOIL registration,https://prepsoil.eu/living-labs-and-lighthouses/map,no automatic flags
