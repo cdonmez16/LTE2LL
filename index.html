@@ -7,7 +7,7 @@
 <meta name="description" content="Geospatial workbench linking European long-term agricultural field experiments (LTEs) and soil Living Labs (LLs): candidate knowledge connections, evidence matrices, co-design and evidence briefings.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="css/app.css?v=1.0.4">
+<link rel="stylesheet" href="css/app.css?v=1.0.4-about1">
 
 <style id="lte2ll-brand-override">
 /* LTE2LL v1.0.4: visible even if css/app.css remains cached. */
@@ -113,6 +113,7 @@
       </div>
       <div class="tb-group grow"><span id="scopeLine" class="scope-line"></span></div>
       <button id="resetAll" class="tb-btn ghost" title="Reset selection and filters">Reset</button>
+      <button id="aboutLTE2LL" class="tb-btn about-trigger" type="button" aria-haspopup="dialog"><span aria-hidden="true">ⓘ</span> About LTE2LL</button>
     </header>
 
     <!-- 01 EXPLORE -->
@@ -266,6 +267,24 @@
   </div>
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
+<dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutTitle">
+  <div class="about-heading"><h2 id="aboutTitle">About LTE2LL</h2><form method="dialog"><button class="about-close" aria-label="Close information" autofocus>×</button></form></div>
+  <div class="about-content">
+    <p>LTE2LL is an independently developed scientific research prototype exploring knowledge exchange pathways between long-term experiments and soil Living Labs. The demonstration integrates metadata from the BonaRes LTE-Map and PREPSOIL Living Lab Atlas, with acknowledgement of the original data providers.</p>
+    <h3>Data sources</h3>
+    <ul><li><a href="https://tools.bonares.de/ltfe/" target="_blank" rel="noopener noreferrer">BonaRes LTE-Map</a></li><li><a href="https://prepsoil.eu/living-labs-and-lighthouses/map" target="_blank" rel="noopener noreferrer">PREPSOIL Living Lab and Lighthouse Atlas</a></li></ul>
+    <p class="about-credit">© 2026 Cenk Dönmez — Software and analytical framework. Third-party data remain subject to their respective licensing conditions. See <a href="DATA_LICENSES.md" target="_blank" rel="noopener">data sources and licensing notes</a>.</p>
+  </div>
+</dialog>
+<script>
+(function () {
+  const button = document.getElementById('aboutLTE2LL');
+  const dialog = document.getElementById('aboutDialog');
+  button.addEventListener('click', () => dialog.showModal());
+  dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
+  dialog.addEventListener('close', () => button.focus());
+})();
+</script>
 
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="vendor/proj4/proj4.js"></script>
